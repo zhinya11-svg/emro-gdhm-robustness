@@ -1,0 +1,120 @@
+{
+ "extracted_utc": "2026-10-26T06:23:23+00:00",
+ "api": "https://monitor.digitalhealthmonitor.org/api",
+ "countries": {
+  "AFG": {
+   "published_years": [
+    "2024",
+    "2023",
+    "Version1"
+   ]
+  },
+  "BHR": {
+   "published_years": [
+    "2023"
+   ]
+  },
+  "DJI": {
+   "published_years": []
+  },
+  "EGY": {
+   "published_years": [
+    "2023"
+   ]
+  },
+  "IRN": {
+   "published_years": [
+    "2023"
+   ]
+  },
+  "IRQ": {
+   "published_years": [
+    "2023"
+   ]
+  },
+  "JOR": {
+   "published_years": [
+    "2023",
+    "Version1"
+   ]
+  },
+  "KWT": {
+   "published_years": [
+    "2023",
+    "Version1"
+   ]
+  },
+  "LBN": {
+   "published_years": [
+    "2023"
+   ]
+  },
+  "LBY": {
+   "published_years": [
+    "2023"
+   ]
+  },
+  "MAR": {
+   "published_years": [
+    "2024",
+    "2023"
+   ]
+  },
+  "OMN": {
+   "published_years": [
+    "2023"
+   ]
+  },
+  "PAK": {
+   "published_years": [
+    "2023",
+    "Version1"
+   ]
+  },
+  "PSE": {
+   "published_years": []
+  },
+  "QAT": {
+   "published_years": [
+    "2023"
+   ]
+  },
+  "SAU": {
+   "published_years": [
+    "2024",
+    "2023"
+   ]
+  },
+  "SOM": {
+   "published_years": [
+    "2024"
+   ]
+  },
+  "SDN": {
+   "published_years": [
+    "2023"
+   ]
+  },
+  "SYR": {
+   "published_years": []
+  },
+  "TUN": {
+   "published_years": [
+    "2023"
+   ]
+  },
+  "ARE": {
+   "published_years": [
+    "2023"
+   ]
+  },
+  "YEM": {
+   "published_years": [
+    "2024",
+    "2023"
+   ]
+  }
+ },
+ "indicator_options_extracted_utc": "2026-10-26T06:35:07+00:00",
+ "verified_against_live_platform_utc": "2026-10-26T06:35:07+00:00"
+}
