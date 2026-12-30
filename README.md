@@ -4,6 +4,8 @@ This package reproduces every number, table and figure in the manuscript
 "Digital health maturity phases and rankings in seven Eastern Mediterranean countries:
 a methodological case study of robustness, balance and weight-free comparisons".
 
+**Author:** Zhinya Kawa Othman (ORCID 0009-0008-3914-0867)
+
 ## Source data
 Country records of the Global Digital Health Monitor (GDHM), https://digitalhealthmonitor.org/,
 retrieved through the platform's public API on 26 October 2026 (2023–2024 records of the
@@ -53,3 +55,6 @@ have changed since 26 October 2026, so a new download can differ from the data i
 ## Key checks
 - The reconstructed scoring rule reproduces the published overall phases of all 13 country-completed records on the current instrument (9 approved and 4 pending), and all 118 published domain scores and domain phases from 23 current-instrument records (`step1_check_data`).
 - `outputs/key_numbers.json` and `outputs/results_traceability.csv` link each number in the manuscript to the output it comes from.
+
+## License
+MIT License (see `LICENSE`). The Inter font (`fonts/`) and the Natural Earth boundaries (`maps/`) keep their own terms.
