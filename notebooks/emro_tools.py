@@ -1,11 +1,9 @@
-"""Tools for the EMRO DHT analysis (Steps 3 to 8).
+"""Functions for the analysis (Steps 3 to 8).
 
-This file holds, unchanged, the functions that the project's analysis script uses:
-the scoring recipe (Step 4), the Monte Carlo and Sobol sensitivity analysis (Step 4),
-the balance index (Step 5), the partial order (Step 6) and the phase rules (Step 3).
-Notebook Step 8 imports them so the code is not repeated.
+Scoring rules, Monte Carlo design, sensitivity indices, balance index, partial order and phase rules.
+The notebook of Step 8 imports this file.
 
-Set  emro_tools.WEIGHT_SCHEME = "dirichlet"  for unrestricted domain weights, and back to "pm50" afterwards.
+Set  emro_tools.WEIGHT_SCHEME = "dirichlet"  for unrestricted domain weights (scenario C); the default is "pm50".
 """
 import itertools
 import json
@@ -296,7 +294,7 @@ def save(res, prefix):
 
 
 def draw_weight_free(meta, poset, avg_height, mrp, path):
-    """Draft figure for a partial order: A Hasse diagram, B mutual ranking probabilities, C average position."""
+    """Exploratory plot of a partial order: A Hasse diagram, B mutual ranking probabilities, C average position."""
     import matplotlib.pyplot as plt
     n = len(meta)
     names = meta.country.tolist()
