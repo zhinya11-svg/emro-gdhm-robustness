@@ -1,0 +1,241 @@
+{
+ "primary_countries": [
+  "United Arab Emirates",
+  "Egypt",
+  "Iraq",
+  "Morocco",
+  "Pakistan",
+  "Saudi Arabia",
+  "Somalia"
+ ],
+ "primary_years": [
+  "2023",
+  "2023",
+  "2023",
+  "2024",
+  "2023",
+  "2024",
+  "2024"
+ ],
+ "mc_primary": {
+  "label": "primary",
+  "n_units": 7,
+  "n_base": 65536,
+  "n_model_runs": 458752,
+  "mean_rank_shift_mean": 0.03652300153459821,
+  "mean_rank_shift_p95": 0.2857142857142857,
+  "share_runs_reference_order": 0.8721694946289062,
+  "share_runs_with_tied_ranks": 0.0
+ },
+ "mc_with_pending": {
+  "label": "with_pending",
+  "n_units": 10,
+  "n_base": 65536,
+  "n_model_runs": 458752,
+  "mean_rank_shift_mean": 0.5914962768554687,
+  "mean_rank_shift_p95": 0.8,
+  "share_runs_reference_order": 0.02176666259765625,
+  "share_runs_with_tied_ranks": 0.0
+ },
+ "mc_morocco_2023": {
+  "label": "morocco_2023",
+  "n_units": 7,
+  "n_base": 65536,
+  "n_model_runs": 458752,
+  "mean_rank_shift_mean": 0.029861450195312497,
+  "mean_rank_shift_p95": 0.2857142857142857,
+  "share_runs_reference_order": 0.8954849243164062,
+  "share_runs_with_tied_ranks": 0.0
+ },
+ "mc_dirichlet_weights": {
+  "label": "dirichlet_weights",
+  "n_units": 7,
+  "n_base": 65536,
+  "n_model_runs": 458752,
+  "mean_rank_shift_mean": 0.10023934500558035,
+  "mean_rank_shift_p95": 0.2857142857142857,
+  "share_runs_reference_order": 0.68792724609375,
+  "share_runs_with_tied_ranks": 0.0
+ },
+ "item_level_comparable_pairs_primary": 11,
+ "poset_primary": {
+  "pairs": 21,
+  "comparable_pairs": 15,
+  "incomparable_pairs": 6,
+  "n_linear_extensions": 15
+ },
+ "poset_with_pending": {
+  "pairs": 45,
+  "comparable_pairs": 27,
+  "incomparable_pairs": 18,
+  "n_linear_extensions": 832
+ },
+ "items_changed_2023_2024": {
+  "MAR": 3,
+  "SAU": 0
+ },
+ "seed": 20261026,
+ "data": {
+  "retrieved_utc": "2026-10-26T06:23:23+00:00",
+  "member_states": 22,
+  "record_rows": 30,
+  "records_with_data": 27,
+  "status_counts": {
+   "approved": 13,
+   "platform_prepopulated": 10,
+   "submitted_pending": 4,
+   "no_record": 3
+  },
+  "role_counts": {
+   "Excluded: prepopulated by the platform": 10,
+   "Primary analysis": 7,
+   "Excluded: earlier instrument": 4,
+   "Sensitivity analysis": 3,
+   "No record on the platform": 3,
+   "Change analysis": 2,
+   "Excluded: superseded record": 1
+  },
+  "primary_countries_n": 7
+ },
+ "scoring_rule": {
+  "overall_phase_reproduced": "13 of 13",
+  "domain_score_from_core": "118 of 118",
+  "domain_score_from_all_items": "83 of 118",
+  "ceiling_phase": "118 of 118"
+ },
+ "phases": {
+  "published": {
+   "SAU": 5,
+   "ARE": 5,
+   "EGY": 3,
+   "MAR": 2,
+   "PAK": 2,
+   "SOM": 2,
+   "IRQ": 2
+  },
+  "countries_changed_by_nearest_rounding": [
+   "EGY",
+   "SOM",
+   "IRQ"
+  ],
+  "countries_changed_by_rounding_down": 7,
+  "countries_changed_by_geometric_mean": 0,
+  "countries_changed_by_ampi": 0,
+  "phase_kept_probability": {
+   "ARE": 1.0,
+   "EGY": 1.0,
+   "IRQ": 1.0,
+   "MAR": 0.888,
+   "PAK": 1.0,
+   "SAU": 1.0,
+   "SOM": 1.0
+  }
+ },
+ "ranks": {
+  "probability_of_reference_rank": {
+   "ARE": 1.0,
+   "EGY": 1.0,
+   "IRQ": 1.0,
+   "MAR": 0.96,
+   "PAK": 0.872,
+   "SAU": 1.0,
+   "SOM": 0.912
+  }
+ },
+ "sensitivity_indices_rank_shift": {
+  "Item set": {
+   "S1": 0.033,
+   "ST": 0.566
+  },
+  "Aggregation level": {
+   "S1": 0.014,
+   "ST": 0.524
+  },
+  "Domain weights": {
+   "S1": 0.046,
+   "ST": 0.316
+  },
+  "Aggregation function": {
+   "S1": 0.093,
+   "ST": 0.666
+  },
+  "Missing-item rule": {
+   "S1": 0.005,
+   "ST": 0.094
+  }
+ },
+ "balance": {
+  "countries_whose_rank_changes_with_ampi": 0,
+  "imbalance_penalty": {
+   "ARE": 0.361,
+   "EGY": 1.32,
+   "IRQ": 0.076,
+   "MAR": 1.473,
+   "PAK": 0.14,
+   "SAU": 0.055,
+   "SOM": 1.005
+  }
+ },
+ "change_morocco_saudi": {
+  "mean_domain_score": {
+   "MAR_2023": 1.8357,
+   "MAR_2024": 1.8357,
+   "SAU_2023": 4.9,
+   "SAU_2024": 4.9
+  }
+ },
+ "sensitivity_scenarios": {
+  "Primary (7 countries)": {
+   "countries": 7,
+   "base_draws": 65536,
+   "model_evaluations": 458752,
+   "share_reference_order": 0.872,
+   "mean_abs_rank_shift": 0.0365,
+   "largest_total_index_factor": "Aggregation function",
+   "largest_total_index": 0.666,
+   "comparable_pairs": "15 of 21",
+   "linear_extensions": 15,
+   "lowest_phase_retention": 0.888,
+   "country_lowest_phase_retention": "Morocco"
+  },
+  "A: pending records added (10)": {
+   "countries": 10,
+   "base_draws": 65536,
+   "model_evaluations": 458752,
+   "share_reference_order": 0.022,
+   "mean_abs_rank_shift": 0.5915,
+   "largest_total_index_factor": "Missing-item rule",
+   "largest_total_index": 0.735,
+   "comparable_pairs": "27 of 45",
+   "linear_extensions": 832,
+   "lowest_phase_retention": 0.888,
+   "country_lowest_phase_retention": "Morocco"
+  },
+  "C: unrestricted weights": {
+   "countries": 7,
+   "base_draws": 65536,
+   "model_evaluations": 458752,
+   "share_reference_order": 0.688,
+   "mean_abs_rank_shift": 0.1002,
+   "largest_total_index_factor": "Domain weights",
+   "largest_total_index": 0.659,
+   "comparable_pairs": "15 of 21",
+   "linear_extensions": 15,
+   "lowest_phase_retention": 0.787,
+   "country_lowest_phase_retention": "Morocco"
+  },
+  "B: Morocco 2023": {
+   "countries": 7,
+   "base_draws": 65536,
+   "model_evaluations": 458752,
+   "share_reference_order": 0.895,
+   "mean_abs_rank_shift": 0.0299,
+   "largest_total_index_factor": "Aggregation function",
+   "largest_total_index": 0.692,
+   "comparable_pairs": "15 of 21",
+   "linear_extensions": 15,
+   "lowest_phase_retention": 0.878,
+   "country_lowest_phase_retention": "Morocco"
+  }
+ }
+}

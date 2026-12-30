@@ -1,0 +1,13 @@
+iso3,country,year,status,Leadership and governance,Strategy and investment,"Legislation, policy and compliance",Workforce,Standards and interoperability,Infrastructure,Services and applications,mean_domain_score,analytic_role
+MAR,Morocco,2023,approved,2.5,1.5,1.75,1.0,1.5,3.0,1.6,1.8357,Change analysis
+SAU,Saudi Arabia,2023,approved,5.0,5.0,5.0,5.0,5.0,4.5,4.8,4.9,Change analysis
+EGY,Egypt,2023,approved,2.0,1.5,3.5,2.25,1.5,3.0,3.0,2.3929,Primary analysis
+IRQ,Iraq,2023,approved,1.25,1.0,1.25,1.0,1.0,1.0,1.4,1.1286,Primary analysis
+MAR,Morocco,2024,approved,2.75,1.5,2.0,1.0,1.0,3.0,1.6,1.8357,Primary analysis
+PAK,Pakistan,2023,approved,1.5,1.5,1.5,2.0,1.5,2.0,1.8,1.6857,Primary analysis
+SAU,Saudi Arabia,2024,approved,5.0,5.0,5.0,5.0,5.0,4.5,4.8,4.9,Primary analysis
+SOM,Somalia,2024,approved,2.25,1.0,1.0,1.25,1.0,1.0,2.4,1.4143,Primary analysis
+ARE,United Arab Emirates,2023,approved,4.5,5.0,4.75,3.75,5.0,4.5,4.0,4.5,Primary analysis
+AFG,Afghanistan,2024,submitted_pending,4.0,1.0,1.0,1.0,1.5,2.0,2.5,1.8571,Sensitivity analysis
+JOR,Jordan,2023,submitted_pending,2.25,2.0,3.0,2.25,1.5,3.0,4.0,2.5714,Sensitivity analysis
+YEM,Yemen,2024,submitted_pending,1.5,1.5,1.3333,1.25,1.5,3.0,2.4,1.7833,Sensitivity analysis

@@ -1,0 +1,158 @@
+number,value,source_file
+primary_countries,"[""United Arab Emirates"", ""Egypt"", ""Iraq"", ""Morocco"", ""Pakistan"", ""Saudi Arabia"", ""Somalia""]",analytic_primary.csv (data/)
+primary_years,"[""2023"", ""2023"", ""2023"", ""2024"", ""2023"", ""2024"", ""2024""]",analytic_primary.csv (data/)
+mc_primary.label,primary,primary_mc_summary.json
+mc_primary.n_units,7,primary_mc_summary.json
+mc_primary.n_base,65536,primary_mc_summary.json
+mc_primary.n_model_runs,458752,primary_mc_summary.json
+mc_primary.mean_rank_shift_mean,0.03652300153459821,primary_mc_summary.json
+mc_primary.mean_rank_shift_p95,0.2857142857142857,primary_mc_summary.json
+mc_primary.share_runs_reference_order,0.8721694946289062,primary_mc_summary.json
+mc_primary.share_runs_with_tied_ranks,0.0,primary_mc_summary.json
+mc_with_pending.label,with_pending,sens_pending_mc_summary.json
+mc_with_pending.n_units,10,sens_pending_mc_summary.json
+mc_with_pending.n_base,65536,sens_pending_mc_summary.json
+mc_with_pending.n_model_runs,458752,sens_pending_mc_summary.json
+mc_with_pending.mean_rank_shift_mean,0.5914962768554687,sens_pending_mc_summary.json
+mc_with_pending.mean_rank_shift_p95,0.8,sens_pending_mc_summary.json
+mc_with_pending.share_runs_reference_order,0.02176666259765625,sens_pending_mc_summary.json
+mc_with_pending.share_runs_with_tied_ranks,0.0,sens_pending_mc_summary.json
+mc_morocco_2023.label,morocco_2023,sens_mar2023_mc_summary.json
+mc_morocco_2023.n_units,7,sens_mar2023_mc_summary.json
+mc_morocco_2023.n_base,65536,sens_mar2023_mc_summary.json
+mc_morocco_2023.n_model_runs,458752,sens_mar2023_mc_summary.json
+mc_morocco_2023.mean_rank_shift_mean,0.029861450195312497,sens_mar2023_mc_summary.json
+mc_morocco_2023.mean_rank_shift_p95,0.2857142857142857,sens_mar2023_mc_summary.json
+mc_morocco_2023.share_runs_reference_order,0.8954849243164062,sens_mar2023_mc_summary.json
+mc_morocco_2023.share_runs_with_tied_ranks,0.0,sens_mar2023_mc_summary.json
+mc_dirichlet_weights.label,dirichlet_weights,sens_dirichlet_mc_summary.json
+mc_dirichlet_weights.n_units,7,sens_dirichlet_mc_summary.json
+mc_dirichlet_weights.n_base,65536,sens_dirichlet_mc_summary.json
+mc_dirichlet_weights.n_model_runs,458752,sens_dirichlet_mc_summary.json
+mc_dirichlet_weights.mean_rank_shift_mean,0.10023934500558035,sens_dirichlet_mc_summary.json
+mc_dirichlet_weights.mean_rank_shift_p95,0.2857142857142857,sens_dirichlet_mc_summary.json
+mc_dirichlet_weights.share_runs_reference_order,0.68792724609375,sens_dirichlet_mc_summary.json
+mc_dirichlet_weights.share_runs_with_tied_ranks,0.0,sens_dirichlet_mc_summary.json
+item_level_comparable_pairs_primary,11,analytic_primary.csv (data/)
+poset_primary.pairs,21,primary_poset.json
+poset_primary.comparable_pairs,15,primary_poset.json
+poset_primary.incomparable_pairs,6,primary_poset.json
+poset_primary.n_linear_extensions,15,primary_poset.json
+poset_with_pending.pairs,45,sens_pending_poset.json
+poset_with_pending.comparable_pairs,27,sens_pending_poset.json
+poset_with_pending.incomparable_pairs,18,sens_pending_poset.json
+poset_with_pending.n_linear_extensions,832,sens_pending_poset.json
+items_changed_2023_2024.MAR,3,change_indicator.csv
+items_changed_2023_2024.SAU,0,change_indicator.csv
+seed,20261026,Step 0
+data.retrieved_utc,2026-10-26T06:23:23+00:00,"emro-dht-data 26102026.xlsx, Records sheet"
+data.member_states,22,"emro-dht-data 26102026.xlsx, Records sheet"
+data.record_rows,30,"emro-dht-data 26102026.xlsx, Records sheet"
+data.records_with_data,27,"emro-dht-data 26102026.xlsx, Records sheet"
+data.status_counts.approved,13,"emro-dht-data 26102026.xlsx, Records sheet"
+data.status_counts.platform_prepopulated,10,"emro-dht-data 26102026.xlsx, Records sheet"
+data.status_counts.submitted_pending,4,"emro-dht-data 26102026.xlsx, Records sheet"
+data.status_counts.no_record,3,"emro-dht-data 26102026.xlsx, Records sheet"
+data.role_counts.Excluded: prepopulated by the platform,10,"emro-dht-data 26102026.xlsx, Records sheet"
+data.role_counts.Primary analysis,7,"emro-dht-data 26102026.xlsx, Records sheet"
+data.role_counts.Excluded: earlier instrument,4,"emro-dht-data 26102026.xlsx, Records sheet"
+data.role_counts.Sensitivity analysis,3,"emro-dht-data 26102026.xlsx, Records sheet"
+data.role_counts.No record on the platform,3,"emro-dht-data 26102026.xlsx, Records sheet"
+data.role_counts.Change analysis,2,"emro-dht-data 26102026.xlsx, Records sheet"
+data.role_counts.Excluded: superseded record,1,"emro-dht-data 26102026.xlsx, Records sheet"
+data.primary_countries_n,7,"emro-dht-data 26102026.xlsx, Records sheet"
+scoring_rule.overall_phase_reproduced,13 of 13,scoring_rule_check.csv (data/)
+scoring_rule.domain_score_from_core,118 of 118,scoring_rule_check.csv (data/)
+scoring_rule.domain_score_from_all_items,83 of 118,scoring_rule_check.csv (data/)
+scoring_rule.ceiling_phase,118 of 118,scoring_rule_check.csv (data/)
+phases.published.SAU,5,"primary_phase_rules.csv, primary_rank_distribution.csv"
+phases.published.ARE,5,"primary_phase_rules.csv, primary_rank_distribution.csv"
+phases.published.EGY,3,"primary_phase_rules.csv, primary_rank_distribution.csv"
+phases.published.MAR,2,"primary_phase_rules.csv, primary_rank_distribution.csv"
+phases.published.PAK,2,"primary_phase_rules.csv, primary_rank_distribution.csv"
+phases.published.SOM,2,"primary_phase_rules.csv, primary_rank_distribution.csv"
+phases.published.IRQ,2,"primary_phase_rules.csv, primary_rank_distribution.csv"
+phases.countries_changed_by_nearest_rounding,"[""EGY"", ""SOM"", ""IRQ""]","primary_phase_rules.csv, primary_rank_distribution.csv"
+phases.countries_changed_by_rounding_down,7,"primary_phase_rules.csv, primary_rank_distribution.csv"
+phases.countries_changed_by_geometric_mean,0,"primary_phase_rules.csv, primary_rank_distribution.csv"
+phases.countries_changed_by_ampi,0,"primary_phase_rules.csv, primary_rank_distribution.csv"
+phases.phase_kept_probability.ARE,1.0,"primary_phase_rules.csv, primary_rank_distribution.csv"
+phases.phase_kept_probability.EGY,1.0,"primary_phase_rules.csv, primary_rank_distribution.csv"
+phases.phase_kept_probability.IRQ,1.0,"primary_phase_rules.csv, primary_rank_distribution.csv"
+phases.phase_kept_probability.MAR,0.888,"primary_phase_rules.csv, primary_rank_distribution.csv"
+phases.phase_kept_probability.PAK,1.0,"primary_phase_rules.csv, primary_rank_distribution.csv"
+phases.phase_kept_probability.SAU,1.0,"primary_phase_rules.csv, primary_rank_distribution.csv"
+phases.phase_kept_probability.SOM,1.0,"primary_phase_rules.csv, primary_rank_distribution.csv"
+ranks.probability_of_reference_rank.ARE,1.0,primary_rank_distribution.csv
+ranks.probability_of_reference_rank.EGY,1.0,primary_rank_distribution.csv
+ranks.probability_of_reference_rank.IRQ,1.0,primary_rank_distribution.csv
+ranks.probability_of_reference_rank.MAR,0.96,primary_rank_distribution.csv
+ranks.probability_of_reference_rank.PAK,0.872,primary_rank_distribution.csv
+ranks.probability_of_reference_rank.SAU,1.0,primary_rank_distribution.csv
+ranks.probability_of_reference_rank.SOM,0.912,primary_rank_distribution.csv
+sensitivity_indices_rank_shift.Item set.S1,0.033,primary_sobol.csv
+sensitivity_indices_rank_shift.Item set.ST,0.566,primary_sobol.csv
+sensitivity_indices_rank_shift.Aggregation level.S1,0.014,primary_sobol.csv
+sensitivity_indices_rank_shift.Aggregation level.ST,0.524,primary_sobol.csv
+sensitivity_indices_rank_shift.Domain weights.S1,0.046,primary_sobol.csv
+sensitivity_indices_rank_shift.Domain weights.ST,0.316,primary_sobol.csv
+sensitivity_indices_rank_shift.Aggregation function.S1,0.093,primary_sobol.csv
+sensitivity_indices_rank_shift.Aggregation function.ST,0.666,primary_sobol.csv
+sensitivity_indices_rank_shift.Missing-item rule.S1,0.005,primary_sobol.csv
+sensitivity_indices_rank_shift.Missing-item rule.ST,0.094,primary_sobol.csv
+balance.countries_whose_rank_changes_with_ampi,0,primary_balance.csv
+balance.imbalance_penalty.ARE,0.361,primary_balance.csv
+balance.imbalance_penalty.EGY,1.32,primary_balance.csv
+balance.imbalance_penalty.IRQ,0.076,primary_balance.csv
+balance.imbalance_penalty.MAR,1.473,primary_balance.csv
+balance.imbalance_penalty.PAK,0.14,primary_balance.csv
+balance.imbalance_penalty.SAU,0.055,primary_balance.csv
+balance.imbalance_penalty.SOM,1.005,primary_balance.csv
+change_morocco_saudi.mean_domain_score.MAR_2023,1.8357,change_domain.csv
+change_morocco_saudi.mean_domain_score.MAR_2024,1.8357,change_domain.csv
+change_morocco_saudi.mean_domain_score.SAU_2023,4.9,change_domain.csv
+change_morocco_saudi.mean_domain_score.SAU_2024,4.9,change_domain.csv
+sensitivity_scenarios.Primary (7 countries).countries,7,sensitivity_summary.csv
+sensitivity_scenarios.Primary (7 countries).base_draws,65536,sensitivity_summary.csv
+sensitivity_scenarios.Primary (7 countries).model_evaluations,458752,sensitivity_summary.csv
+sensitivity_scenarios.Primary (7 countries).share_reference_order,0.872,sensitivity_summary.csv
+sensitivity_scenarios.Primary (7 countries).mean_abs_rank_shift,0.0365,sensitivity_summary.csv
+sensitivity_scenarios.Primary (7 countries).largest_total_index_factor,Aggregation function,sensitivity_summary.csv
+sensitivity_scenarios.Primary (7 countries).largest_total_index,0.666,sensitivity_summary.csv
+sensitivity_scenarios.Primary (7 countries).comparable_pairs,15 of 21,sensitivity_summary.csv
+sensitivity_scenarios.Primary (7 countries).linear_extensions,15,sensitivity_summary.csv
+sensitivity_scenarios.Primary (7 countries).lowest_phase_retention,0.888,sensitivity_summary.csv
+sensitivity_scenarios.Primary (7 countries).country_lowest_phase_retention,Morocco,sensitivity_summary.csv
+sensitivity_scenarios.A: pending records added (10).countries,10,sensitivity_summary.csv
+sensitivity_scenarios.A: pending records added (10).base_draws,65536,sensitivity_summary.csv
+sensitivity_scenarios.A: pending records added (10).model_evaluations,458752,sensitivity_summary.csv
+sensitivity_scenarios.A: pending records added (10).share_reference_order,0.022,sensitivity_summary.csv
+sensitivity_scenarios.A: pending records added (10).mean_abs_rank_shift,0.5915,sensitivity_summary.csv
+sensitivity_scenarios.A: pending records added (10).largest_total_index_factor,Missing-item rule,sensitivity_summary.csv
+sensitivity_scenarios.A: pending records added (10).largest_total_index,0.735,sensitivity_summary.csv
+sensitivity_scenarios.A: pending records added (10).comparable_pairs,27 of 45,sensitivity_summary.csv
+sensitivity_scenarios.A: pending records added (10).linear_extensions,832,sensitivity_summary.csv
+sensitivity_scenarios.A: pending records added (10).lowest_phase_retention,0.888,sensitivity_summary.csv
+sensitivity_scenarios.A: pending records added (10).country_lowest_phase_retention,Morocco,sensitivity_summary.csv
+sensitivity_scenarios.C: unrestricted weights.countries,7,sensitivity_summary.csv
+sensitivity_scenarios.C: unrestricted weights.base_draws,65536,sensitivity_summary.csv
+sensitivity_scenarios.C: unrestricted weights.model_evaluations,458752,sensitivity_summary.csv
+sensitivity_scenarios.C: unrestricted weights.share_reference_order,0.688,sensitivity_summary.csv
+sensitivity_scenarios.C: unrestricted weights.mean_abs_rank_shift,0.1002,sensitivity_summary.csv
+sensitivity_scenarios.C: unrestricted weights.largest_total_index_factor,Domain weights,sensitivity_summary.csv
+sensitivity_scenarios.C: unrestricted weights.largest_total_index,0.659,sensitivity_summary.csv
+sensitivity_scenarios.C: unrestricted weights.comparable_pairs,15 of 21,sensitivity_summary.csv
+sensitivity_scenarios.C: unrestricted weights.linear_extensions,15,sensitivity_summary.csv
+sensitivity_scenarios.C: unrestricted weights.lowest_phase_retention,0.787,sensitivity_summary.csv
+sensitivity_scenarios.C: unrestricted weights.country_lowest_phase_retention,Morocco,sensitivity_summary.csv
+sensitivity_scenarios.B: Morocco 2023.countries,7,sensitivity_summary.csv
+sensitivity_scenarios.B: Morocco 2023.base_draws,65536,sensitivity_summary.csv
+sensitivity_scenarios.B: Morocco 2023.model_evaluations,458752,sensitivity_summary.csv
+sensitivity_scenarios.B: Morocco 2023.share_reference_order,0.895,sensitivity_summary.csv
+sensitivity_scenarios.B: Morocco 2023.mean_abs_rank_shift,0.0299,sensitivity_summary.csv
+sensitivity_scenarios.B: Morocco 2023.largest_total_index_factor,Aggregation function,sensitivity_summary.csv
+sensitivity_scenarios.B: Morocco 2023.largest_total_index,0.692,sensitivity_summary.csv
+sensitivity_scenarios.B: Morocco 2023.comparable_pairs,15 of 21,sensitivity_summary.csv
+sensitivity_scenarios.B: Morocco 2023.linear_extensions,15,sensitivity_summary.csv
+sensitivity_scenarios.B: Morocco 2023.lowest_phase_retention,0.878,sensitivity_summary.csv
+sensitivity_scenarios.B: Morocco 2023.country_lowest_phase_retention,Morocco,sensitivity_summary.csv

@@ -1,0 +1,6 @@
+Factor,Random inputs,Levels and decoding
+Item set,u0,u0 < 0.5: the 23 core items; otherwise all 31 items
+Aggregation level,u1,"u1 < 0.5: two stages (items to domains, then domains to a composite); otherwise one stage (all items equal)"
+Domain weights,u2 to u8,"each weight is 50% to 150% of 1/7, then rescaled to sum to 1 (two-stage only)"
+Aggregation function,u9,u9 < 1/3: ordinary mean; < 2/3: geometric mean; otherwise AMPI
+Missing-item rule,u10,u10 < 0.5: leave unscored items out; otherwise count them as phase 1

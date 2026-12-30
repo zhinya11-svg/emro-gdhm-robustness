@@ -1,0 +1,31 @@
+iso3,country,year,status,items_scored,overall_phase_published,analytic_role
+AFG,Afghanistan,Version1,approved,20 of 31,2.0,Excluded: earlier instrument
+AFG,Afghanistan,2024,submitted_pending,20 of 31,2.0,Sensitivity analysis
+AFG,Afghanistan,2023,submitted_pending,21 of 31,2.0,Excluded: superseded record
+BHR,Bahrain,2023,platform_prepopulated,7 of 31,4.0,Excluded: prepopulated by the platform
+DJI,Djibouti,,no_record,0 of 0,,No record on the platform
+EGY,Egypt,2023,approved,31 of 31,3.0,Primary analysis
+IRN,"Iran, Islamic Republic of",2023,platform_prepopulated,7 of 31,4.0,Excluded: prepopulated by the platform
+IRQ,Iraq,2023,approved,30 of 31,2.0,Primary analysis
+JOR,Jordan,Version1,approved,22 of 31,4.0,Excluded: earlier instrument
+JOR,Jordan,2023,submitted_pending,30 of 31,3.0,Sensitivity analysis
+KWT,Kuwait,Version1,approved,22 of 31,3.0,Excluded: earlier instrument
+KWT,Kuwait,2023,platform_prepopulated,7 of 31,4.0,Excluded: prepopulated by the platform
+LBN,Lebanon,2023,platform_prepopulated,7 of 31,3.0,Excluded: prepopulated by the platform
+LBY,Libya,2023,platform_prepopulated,2 of 31,3.0,Excluded: prepopulated by the platform
+MAR,Morocco,2024,approved,31 of 31,2.0,Primary analysis
+MAR,Morocco,2023,approved,31 of 31,2.0,Change analysis
+OMN,Oman,2023,platform_prepopulated,7 of 31,4.0,Excluded: prepopulated by the platform
+PAK,Pakistan,Version1,approved,22 of 31,2.0,Excluded: earlier instrument
+PAK,Pakistan,2023,approved,30 of 31,2.0,Primary analysis
+PSE,Palestine,,no_record,0 of 0,,No record on the platform
+QAT,Qatar,2023,platform_prepopulated,7 of 31,4.0,Excluded: prepopulated by the platform
+SAU,Saudi Arabia,2024,approved,31 of 31,5.0,Primary analysis
+SAU,Saudi Arabia,2023,approved,31 of 31,5.0,Change analysis
+SOM,Somalia,2024,approved,29 of 31,2.0,Primary analysis
+SDN,Sudan,2023,platform_prepopulated,2 of 31,3.0,Excluded: prepopulated by the platform
+SYR,Syrian Arab Republic,,no_record,0 of 0,,No record on the platform
+TUN,Tunisia,2023,platform_prepopulated,7 of 31,4.0,Excluded: prepopulated by the platform
+ARE,United Arab Emirates,2023,approved,31 of 31,5.0,Primary analysis
+YEM,Yemen,2024,submitted_pending,30 of 31,2.0,Sensitivity analysis
+YEM,Yemen,2023,platform_prepopulated,2 of 31,2.0,Excluded: prepopulated by the platform

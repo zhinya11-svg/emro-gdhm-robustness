@@ -1,0 +1,32 @@
+indicator_code,indicator_name,domain,core,n_scored,n_phase_le2,n_phase_ge4,median_phase,min_phase,max_phase
+1,Digital health prioritized at the national level through dedicated bodies / mechanisms for governance,Leadership and governance,True,7,5,2,2.0,1.0,5.0
+2,Digital Health prioritized at the national level through planning,Leadership and governance,True,7,3,3,3.0,1.0,5.0
+2a,Health is prioritized in national digital transformation and data governance policies,Leadership and governance,False,6,3,3,3.0,2.0,5.0
+3,Readiness for emerging technologies adoption and governance,Leadership and governance,True,7,5,2,1.0,1.0,5.0
+4,"Diversity, Equity, and human rights analysis, planning and monitoring included in national digital health strategies and plans",Leadership and governance,True,7,2,4,4.0,1.0,5.0
+4a,Gender considerations accounted for in digital health strategies and digital health governance,Leadership and governance,False,6,2,2,3.0,1.0,5.0
+5,National eHealth/ Digital Health Strategy or Framework,Strategy and investment,True,7,5,2,1.0,1.0,5.0
+6,Public funding for digital health,Strategy and investment,True,7,5,2,2.0,1.0,5.0
+5a,National digital strategy alignment with Universal Health Coverage (UHC) Core Components,Strategy and investment,False,7,5,2,1.0,1.0,5.0
+6a,Private sector participation and investments in digital health,Strategy and investment,False,7,3,3,3.0,1.0,5.0
+7,Legal Framework for Data Protection (Security/ Cybersecurity),"Legislation, policy and compliance",True,7,3,2,3.0,1.0,5.0
+8,"Laws or Regulations for privacy, consent, confidentiality and access to health information (Privacy)","Legislation, policy and compliance",True,7,3,3,3.0,1.0,5.0
+9,Protocol for regulating or certifying devices and/or health services- including provisions for AI and algorithms (at higher stages of maturity),"Legislation, policy and compliance",True,7,5,2,1.0,1.0,5.0
+10,Cross-border data security and sharing,"Legislation, policy and compliance",True,7,4,3,2.0,1.0,5.0
+9a,Protocol for regulating and certifying AI within health services,"Legislation, policy and compliance",False,7,5,1,1.0,1.0,5.0
+11,Digital health integrated in health and related professional pre-service training (prior to deployment),Workforce,True,7,5,1,1.0,1.0,5.0
+12,Digital health integrated in health and related professional in-service training (after to deployment),Workforce,True,7,4,2,2.0,1.0,5.0
+13,Training of digital health workforce,Workforce,True,7,3,3,3.0,1.0,5.0
+14,Maturity of public sector digital health professional careers,Workforce,True,7,5,2,1.0,1.0,5.0
+15,National digital health architecture and/or health information exchange,Standards and interoperability,True,7,5,2,1.0,1.0,5.0
+16,Health information standards,Standards and interoperability,True,7,5,2,2.0,1.0,5.0
+17,Network readiness,Infrastructure,True,5,1,2,3.0,1.0,4.0
+18,Planning and support for ongoing digital health infrastructure maintenance,Infrastructure,True,7,3,2,3.0,1.0,5.0
+19,Nationally scaled digital health systems,Services and applications,True,7,4,2,2.0,1.0,5.0
+20,"Digital identity management of service providers, administrators, and facilities for digital health, including location data for GIS mapping",Services and applications,True,7,2,2,3.0,2.0,4.0
+21,Digital identity management of individuals for health,Services and applications,True,7,4,2,2.0,1.0,5.0
+21a,Digital identity management of individuals for health,Services and applications,False,7,4,2,2.0,1.0,5.0
+21b,Digital identity management of individuals for health,Services and applications,False,7,3,4,5.0,1.0,5.0
+21c,Digital identity management of individuals for health,Services and applications,False,7,3,4,5.0,1.0,5.0
+22,Secure Patient Feedback Systems,Services and applications,True,7,5,1,2.0,1.0,5.0
+23,Population health management contribution of digital health,Services and applications,True,7,3,3,3.0,1.0,5.0
