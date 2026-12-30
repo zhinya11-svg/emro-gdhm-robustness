@@ -1,0 +1,172 @@
+{
+ "n_units": 10,
+ "pairs": 45,
+ "comparable_pairs": 27,
+ "incomparable_pairs": 18,
+ "n_linear_extensions": 832,
+ "dominance": [
+  [
+   "United Arab Emirates",
+   "Afghanistan"
+  ],
+  [
+   "United Arab Emirates",
+   "Egypt"
+  ],
+  [
+   "United Arab Emirates",
+   "Iraq"
+  ],
+  [
+   "United Arab Emirates",
+   "Jordan"
+  ],
+  [
+   "United Arab Emirates",
+   "Morocco"
+  ],
+  [
+   "United Arab Emirates",
+   "Pakistan"
+  ],
+  [
+   "United Arab Emirates",
+   "Somalia"
+  ],
+  [
+   "United Arab Emirates",
+   "Yemen"
+  ],
+  [
+   "Egypt",
+   "Iraq"
+  ],
+  [
+   "Egypt",
+   "Pakistan"
+  ],
+  [
+   "Egypt",
+   "Yemen"
+  ],
+  [
+   "Jordan",
+   "Iraq"
+  ],
+  [
+   "Jordan",
+   "Pakistan"
+  ],
+  [
+   "Jordan",
+   "Somalia"
+  ],
+  [
+   "Jordan",
+   "Yemen"
+  ],
+  [
+   "Morocco",
+   "Iraq"
+  ],
+  [
+   "Pakistan",
+   "Iraq"
+  ],
+  [
+   "Saudi Arabia",
+   "Afghanistan"
+  ],
+  [
+   "Saudi Arabia",
+   "United Arab Emirates"
+  ],
+  [
+   "Saudi Arabia",
+   "Egypt"
+  ],
+  [
+   "Saudi Arabia",
+   "Iraq"
+  ],
+  [
+   "Saudi Arabia",
+   "Jordan"
+  ],
+  [
+   "Saudi Arabia",
+   "Morocco"
+  ],
+  [
+   "Saudi Arabia",
+   "Pakistan"
+  ],
+  [
+   "Saudi Arabia",
+   "Somalia"
+  ],
+  [
+   "Saudi Arabia",
+   "Yemen"
+  ],
+  [
+   "Yemen",
+   "Iraq"
+  ]
+ ],
+ "cover_relations": [
+  [
+   "United Arab Emirates",
+   "Afghanistan"
+  ],
+  [
+   "United Arab Emirates",
+   "Egypt"
+  ],
+  [
+   "United Arab Emirates",
+   "Jordan"
+  ],
+  [
+   "United Arab Emirates",
+   "Morocco"
+  ],
+  [
+   "Egypt",
+   "Pakistan"
+  ],
+  [
+   "Egypt",
+   "Yemen"
+  ],
+  [
+   "Jordan",
+   "Pakistan"
+  ],
+  [
+   "Jordan",
+   "Somalia"
+  ],
+  [
+   "Jordan",
+   "Yemen"
+  ],
+  [
+   "Morocco",
+   "Iraq"
+  ],
+  [
+   "Pakistan",
+   "Iraq"
+  ],
+  [
+   "Saudi Arabia",
+   "United Arab Emirates"
+  ],
+  [
+   "Yemen",
+   "Iraq"
+  ]
+ ],
+ "equivalent_pairs": []
+}

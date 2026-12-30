@@ -1,0 +1,11 @@
+iso3,country,average_height,min_position,max_position,n_dominates,n_dominated_by,n_incomparable
+AFG,Afghanistan,6.5,3,10,0,2,7
+ARE,United Arab Emirates,2.0,2,2,8,1,0
+EGY,Egypt,4.206730769230769,3,7,3,2,4
+IRQ,Iraq,9.658653846153847,8,10,0,7,2
+JOR,Jordan,3.9038461538461537,3,6,4,2,3
+MAR,Morocco,5.829326923076923,3,9,1,2,6
+PAK,Pakistan,7.224759615384615,5,9,1,4,4
+SAU,Saudi Arabia,1.0,1,1,9,0,0
+SOM,Somalia,7.451923076923077,4,10,0,3,6
+YEM,Yemen,7.224759615384615,5,9,1,4,4

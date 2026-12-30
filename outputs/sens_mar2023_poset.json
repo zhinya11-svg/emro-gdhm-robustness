@@ -1,0 +1,100 @@
+{
+ "n_units": 7,
+ "pairs": 21,
+ "comparable_pairs": 15,
+ "incomparable_pairs": 6,
+ "n_linear_extensions": 15,
+ "dominance": [
+  [
+   "United Arab Emirates",
+   "Egypt"
+  ],
+  [
+   "United Arab Emirates",
+   "Iraq"
+  ],
+  [
+   "United Arab Emirates",
+   "Morocco"
+  ],
+  [
+   "United Arab Emirates",
+   "Pakistan"
+  ],
+  [
+   "United Arab Emirates",
+   "Somalia"
+  ],
+  [
+   "Egypt",
+   "Iraq"
+  ],
+  [
+   "Egypt",
+   "Pakistan"
+  ],
+  [
+   "Morocco",
+   "Iraq"
+  ],
+  [
+   "Pakistan",
+   "Iraq"
+  ],
+  [
+   "Saudi Arabia",
+   "United Arab Emirates"
+  ],
+  [
+   "Saudi Arabia",
+   "Egypt"
+  ],
+  [
+   "Saudi Arabia",
+   "Iraq"
+  ],
+  [
+   "Saudi Arabia",
+   "Morocco"
+  ],
+  [
+   "Saudi Arabia",
+   "Pakistan"
+  ],
+  [
+   "Saudi Arabia",
+   "Somalia"
+  ]
+ ],
+ "cover_relations": [
+  [
+   "United Arab Emirates",
+   "Egypt"
+  ],
+  [
+   "United Arab Emirates",
+   "Morocco"
+  ],
+  [
+   "United Arab Emirates",
+   "Somalia"
+  ],
+  [
+   "Egypt",
+   "Pakistan"
+  ],
+  [
+   "Morocco",
+   "Iraq"
+  ],
+  [
+   "Pakistan",
+   "Iraq"
+  ],
+  [
+   "Saudi Arabia",
+   "United Arab Emirates"
+  ]
+ ],
+ "equivalent_pairs": []
+}

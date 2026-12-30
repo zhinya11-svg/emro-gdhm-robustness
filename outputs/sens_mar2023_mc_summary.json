@@ -1,0 +1,10 @@
+{
+ "label": "morocco_2023",
+ "n_units": 7,
+ "n_base": 65536,
+ "n_model_runs": 458752,
+ "mean_rank_shift_mean": 0.029861450195312497,
+ "mean_rank_shift_p95": 0.2857142857142857,
+ "share_runs_reference_order": 0.8954849243164062,
+ "share_runs_with_tied_ranks": 0.0
+}

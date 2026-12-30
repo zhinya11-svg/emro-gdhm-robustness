@@ -1,0 +1,5 @@
+scenario,countries,base_draws,model_evaluations,share_reference_order,mean_abs_rank_shift,largest_total_index_factor,largest_total_index,comparable_pairs,linear_extensions,lowest_phase_retention,country_lowest_phase_retention
+Primary (7 countries),7,65536,458752,0.872,0.0365,Aggregation function,0.666,15 of 21,15,0.888,Morocco
+A: pending records added (10),10,65536,458752,0.022,0.5915,Missing-item rule,0.735,27 of 45,832,0.888,Morocco
+C: unrestricted weights,7,65536,458752,0.688,0.1002,Domain weights,0.659,15 of 21,15,0.787,Morocco
+B: Morocco 2023,7,65536,458752,0.895,0.0299,Aggregation function,0.692,15 of 21,15,0.878,Morocco

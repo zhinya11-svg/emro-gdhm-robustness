@@ -1,0 +1,10 @@
+{
+ "label": "with_pending",
+ "n_units": 10,
+ "n_base": 65536,
+ "n_model_runs": 458752,
+ "mean_rank_shift_mean": 0.5914962768554687,
+ "mean_rank_shift_p95": 0.8,
+ "share_runs_reference_order": 0.02176666259765625,
+ "share_runs_with_tied_ranks": 0.0
+}
