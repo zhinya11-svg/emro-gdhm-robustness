@@ -1,0 +1,838 @@
+iso3,country,year,status,domain_id,domain,indicator_id,indicator_code,indicator_name,phase,domain_score_published,domain_phase_published
+AFG,Afghanistan,2024,submitted_pending,1,Leadership and governance,1,1,Digital health prioritized at the national level through dedicated bodies / mechanisms for governance,,4.0,4.0
+AFG,Afghanistan,2024,submitted_pending,1,Leadership and governance,2,2,Digital Health prioritized at the national level through planning,4.0,4.0,4.0
+AFG,Afghanistan,2024,submitted_pending,1,Leadership and governance,30,2a,Health is prioritized in national digital transformation and data governance policies,2.0,4.0,4.0
+AFG,Afghanistan,2024,submitted_pending,1,Leadership and governance,31,3,Readiness for emerging technologies adoption and governance,,4.0,4.0
+AFG,Afghanistan,2024,submitted_pending,1,Leadership and governance,32,4,"Diversity, Equity, and human rights analysis, planning and monitoring included in national digital health strategies and plans",,4.0,4.0
+AFG,Afghanistan,2024,submitted_pending,1,Leadership and governance,33,4a,Gender considerations accounted for in digital health strategies and digital health governance,,4.0,4.0
+AFG,Afghanistan,2024,submitted_pending,2,Strategy and investment,3,5,National eHealth/ Digital Health Strategy or Framework,1.0,1.0,1.0
+AFG,Afghanistan,2024,submitted_pending,2,Strategy and investment,37,5a,National digital strategy alignment with Universal Health Coverage (UHC) Core Components,,1.0,1.0
+AFG,Afghanistan,2024,submitted_pending,2,Strategy and investment,4,6,Public funding for digital health,,1.0,1.0
+AFG,Afghanistan,2024,submitted_pending,2,Strategy and investment,38,6a,Private sector participation and investments in digital health,,1.0,1.0
+AFG,Afghanistan,2024,submitted_pending,3,"Legislation, policy and compliance",5,7,Legal Framework for Data Protection (Security/ Cybersecurity),,1.0,1.0
+AFG,Afghanistan,2024,submitted_pending,3,"Legislation, policy and compliance",6,8,"Laws or Regulations for privacy, consent, confidentiality and access to health information (Privacy)",,1.0,1.0
+AFG,Afghanistan,2024,submitted_pending,3,"Legislation, policy and compliance",7,9,Protocol for regulating or certifying devices and/or health services- including provisions for AI and algorithms (at higher stages of maturity),1.0,1.0,1.0
+AFG,Afghanistan,2024,submitted_pending,3,"Legislation, policy and compliance",36,9a,Protocol for regulating and certifying AI within health services,1.0,1.0,1.0
+AFG,Afghanistan,2024,submitted_pending,3,"Legislation, policy and compliance",8,10,Cross-border data security and sharing,1.0,1.0,1.0
+AFG,Afghanistan,2024,submitted_pending,4,Workforce,9,11,Digital health integrated in health and related professional pre-service training (prior to deployment),1.0,1.0,1.0
+AFG,Afghanistan,2024,submitted_pending,4,Workforce,10,12,Digital health integrated in health and related professional in-service training (after to deployment),1.0,1.0,1.0
+AFG,Afghanistan,2024,submitted_pending,4,Workforce,11,13,Training of digital health workforce,1.0,1.0,1.0
+AFG,Afghanistan,2024,submitted_pending,4,Workforce,12,14,Maturity of public sector digital health professional careers,1.0,1.0,1.0
+AFG,Afghanistan,2024,submitted_pending,5,Standards and interoperability,13,15,National digital health architecture and/or health information exchange,1.0,1.5,2.0
+AFG,Afghanistan,2024,submitted_pending,5,Standards and interoperability,14,16,Health information standards,2.0,1.5,2.0
+AFG,Afghanistan,2024,submitted_pending,6,Infrastructure,15,17,Network readiness,,2.0,2.0
+AFG,Afghanistan,2024,submitted_pending,6,Infrastructure,16,18,Planning and support for ongoing digital health infrastructure maintenance,2.0,2.0,2.0
+AFG,Afghanistan,2024,submitted_pending,7,Services and applications,17,19,Nationally scaled digital health systems,2.0,2.5,3.0
+AFG,Afghanistan,2024,submitted_pending,7,Services and applications,18,20,"Digital identity management of service providers, administrators, and facilities for digital health, including location data for GIS mapping",4.0,2.5,3.0
+AFG,Afghanistan,2024,submitted_pending,7,Services and applications,19,21,Digital identity management of individuals for health,2.0,2.5,3.0
+AFG,Afghanistan,2024,submitted_pending,7,Services and applications,27,21a,Digital identity management of individuals for health,3.0,2.5,3.0
+AFG,Afghanistan,2024,submitted_pending,7,Services and applications,28,21b,Digital identity management of individuals for health,2.0,2.5,3.0
+AFG,Afghanistan,2024,submitted_pending,7,Services and applications,29,21c,Digital identity management of individuals for health,2.0,2.5,3.0
+AFG,Afghanistan,2024,submitted_pending,7,Services and applications,34,22,Secure Patient Feedback Systems,,2.5,3.0
+AFG,Afghanistan,2024,submitted_pending,7,Services and applications,35,23,Population health management contribution of digital health,2.0,2.5,3.0
+AFG,Afghanistan,2023,submitted_pending,1,Leadership and governance,1,1,Digital health prioritized at the national level through dedicated bodies / mechanisms for governance,1.0,2.5,3.0
+AFG,Afghanistan,2023,submitted_pending,1,Leadership and governance,2,2,Digital Health prioritized at the national level through planning,4.0,2.5,3.0
+AFG,Afghanistan,2023,submitted_pending,1,Leadership and governance,30,2a,Health is prioritized in national digital transformation and data governance policies,,2.5,3.0
+AFG,Afghanistan,2023,submitted_pending,1,Leadership and governance,31,3,Readiness for emerging technologies adoption and governance,,2.5,3.0
+AFG,Afghanistan,2023,submitted_pending,1,Leadership and governance,32,4,"Diversity, Equity, and human rights analysis, planning and monitoring included in national digital health strategies and plans",,2.5,3.0
+AFG,Afghanistan,2023,submitted_pending,1,Leadership and governance,33,4a,Gender considerations accounted for in digital health strategies and digital health governance,,2.5,3.0
+AFG,Afghanistan,2023,submitted_pending,2,Strategy and investment,3,5,National eHealth/ Digital Health Strategy or Framework,1.0,1.0,1.0
+AFG,Afghanistan,2023,submitted_pending,2,Strategy and investment,37,5a,National digital strategy alignment with Universal Health Coverage (UHC) Core Components,,1.0,1.0
+AFG,Afghanistan,2023,submitted_pending,2,Strategy and investment,4,6,Public funding for digital health,,1.0,1.0
+AFG,Afghanistan,2023,submitted_pending,2,Strategy and investment,38,6a,Private sector participation and investments in digital health,,1.0,1.0
+AFG,Afghanistan,2023,submitted_pending,3,"Legislation, policy and compliance",5,7,Legal Framework for Data Protection (Security/ Cybersecurity),1.0,1.0,1.0
+AFG,Afghanistan,2023,submitted_pending,3,"Legislation, policy and compliance",6,8,"Laws or Regulations for privacy, consent, confidentiality and access to health information (Privacy)",1.0,1.0,1.0
+AFG,Afghanistan,2023,submitted_pending,3,"Legislation, policy and compliance",7,9,Protocol for regulating or certifying devices and/or health services- including provisions for AI and algorithms (at higher stages of maturity),1.0,1.0,1.0
+AFG,Afghanistan,2023,submitted_pending,3,"Legislation, policy and compliance",36,9a,Protocol for regulating and certifying AI within health services,,1.0,1.0
+AFG,Afghanistan,2023,submitted_pending,3,"Legislation, policy and compliance",8,10,Cross-border data security and sharing,1.0,1.0,1.0
+AFG,Afghanistan,2023,submitted_pending,4,Workforce,9,11,Digital health integrated in health and related professional pre-service training (prior to deployment),1.0,1.0,1.0
+AFG,Afghanistan,2023,submitted_pending,4,Workforce,10,12,Digital health integrated in health and related professional in-service training (after to deployment),1.0,1.0,1.0
+AFG,Afghanistan,2023,submitted_pending,4,Workforce,11,13,Training of digital health workforce,1.0,1.0,1.0
+AFG,Afghanistan,2023,submitted_pending,4,Workforce,12,14,Maturity of public sector digital health professional careers,1.0,1.0,1.0
+AFG,Afghanistan,2023,submitted_pending,5,Standards and interoperability,13,15,National digital health architecture and/or health information exchange,1.0,1.5,2.0
+AFG,Afghanistan,2023,submitted_pending,5,Standards and interoperability,14,16,Health information standards,2.0,1.5,2.0
+AFG,Afghanistan,2023,submitted_pending,6,Infrastructure,15,17,Network readiness,,1.0,1.0
+AFG,Afghanistan,2023,submitted_pending,6,Infrastructure,16,18,Planning and support for ongoing digital health infrastructure maintenance,1.0,1.0,1.0
+AFG,Afghanistan,2023,submitted_pending,7,Services and applications,17,19,Nationally scaled digital health systems,2.0,2.0,2.0
+AFG,Afghanistan,2023,submitted_pending,7,Services and applications,18,20,"Digital identity management of service providers, administrators, and facilities for digital health, including location data for GIS mapping",2.0,2.0,2.0
+AFG,Afghanistan,2023,submitted_pending,7,Services and applications,19,21,Digital identity management of individuals for health,2.0,2.0,2.0
+AFG,Afghanistan,2023,submitted_pending,7,Services and applications,27,21a,Digital identity management of individuals for health,3.0,2.0,2.0
+AFG,Afghanistan,2023,submitted_pending,7,Services and applications,28,21b,Digital identity management of individuals for health,2.0,2.0,2.0
+AFG,Afghanistan,2023,submitted_pending,7,Services and applications,29,21c,Digital identity management of individuals for health,2.0,2.0,2.0
+AFG,Afghanistan,2023,submitted_pending,7,Services and applications,34,22,Secure Patient Feedback Systems,,2.0,2.0
+AFG,Afghanistan,2023,submitted_pending,7,Services and applications,35,23,Population health management contribution of digital health,2.0,2.0,2.0
+AFG,Afghanistan,Version1,approved,1,Leadership and governance,1,1,Digital health prioritized at the national level through dedicated bodies / mechanisms for governance,1.0,2.5,3.0
+AFG,Afghanistan,Version1,approved,1,Leadership and governance,2,2,Digital Health prioritized at the national level through planning,4.0,2.5,3.0
+AFG,Afghanistan,Version1,approved,1,Leadership and governance,30,2a,Health is prioritized in national digital transformation and data governance policies,,2.5,3.0
+AFG,Afghanistan,Version1,approved,1,Leadership and governance,31,3,Readiness for emerging technologies adoption and governance,,2.5,3.0
+AFG,Afghanistan,Version1,approved,1,Leadership and governance,32,4,"Diversity, Equity, and human rights analysis, planning and monitoring included in national digital health strategies and plans",,2.5,3.0
+AFG,Afghanistan,Version1,approved,1,Leadership and governance,33,4a,Gender considerations accounted for in digital health strategies and digital health governance,,2.5,3.0
+AFG,Afghanistan,Version1,approved,2,Strategy and investment,3,5,National eHealth/ Digital Health Strategy or Framework,1.0,1.0,1.0
+AFG,Afghanistan,Version1,approved,2,Strategy and investment,37,5a,National digital strategy alignment with Universal Health Coverage (UHC) Core Components,,1.0,1.0
+AFG,Afghanistan,Version1,approved,2,Strategy and investment,4,6,Public funding for digital health,,1.0,1.0
+AFG,Afghanistan,Version1,approved,2,Strategy and investment,38,6a,Private sector participation and investments in digital health,,1.0,1.0
+AFG,Afghanistan,Version1,approved,3,"Legislation, policy and compliance",5,7,Legal Framework for Data Protection (Security/ Cybersecurity),1.0,1.0,1.0
+AFG,Afghanistan,Version1,approved,3,"Legislation, policy and compliance",6,8,"Laws or Regulations for privacy, consent, confidentiality and access to health information (Privacy)",1.0,1.0,1.0
+AFG,Afghanistan,Version1,approved,3,"Legislation, policy and compliance",7,9,Protocol for regulating or certifying devices and/or health services- including provisions for AI and algorithms (at higher stages of maturity),1.0,1.0,1.0
+AFG,Afghanistan,Version1,approved,3,"Legislation, policy and compliance",36,9a,Protocol for regulating and certifying AI within health services,,1.0,1.0
+AFG,Afghanistan,Version1,approved,3,"Legislation, policy and compliance",8,10,Cross-border data security and sharing,1.0,1.0,1.0
+AFG,Afghanistan,Version1,approved,4,Workforce,9,11,Digital health integrated in health and related professional pre-service training (prior to deployment),1.0,1.0,1.0
+AFG,Afghanistan,Version1,approved,4,Workforce,10,12,Digital health integrated in health and related professional in-service training (after to deployment),1.0,1.0,1.0
+AFG,Afghanistan,Version1,approved,4,Workforce,11,13,Training of digital health workforce,1.0,1.0,1.0
+AFG,Afghanistan,Version1,approved,4,Workforce,12,14,Maturity of public sector digital health professional careers,1.0,1.0,1.0
+AFG,Afghanistan,Version1,approved,5,Standards and interoperability,13,15,National digital health architecture and/or health information exchange,1.0,1.5,2.0
+AFG,Afghanistan,Version1,approved,5,Standards and interoperability,14,16,Health information standards,2.0,1.5,2.0
+AFG,Afghanistan,Version1,approved,6,Infrastructure,15,17,Network readiness,,1.0,1.0
+AFG,Afghanistan,Version1,approved,6,Infrastructure,16,18,Planning and support for ongoing digital health infrastructure maintenance,1.0,1.0,1.0
+AFG,Afghanistan,Version1,approved,7,Services and applications,17,19,Nationally scaled digital health systems,2.0,2.0,2.0
+AFG,Afghanistan,Version1,approved,7,Services and applications,18,20,"Digital identity management of service providers, administrators, and facilities for digital health, including location data for GIS mapping",2.0,2.0,2.0
+AFG,Afghanistan,Version1,approved,7,Services and applications,19,21,Digital identity management of individuals for health,2.0,2.0,2.0
+AFG,Afghanistan,Version1,approved,7,Services and applications,27,21a,Digital identity management of individuals for health,3.0,2.0,2.0
+AFG,Afghanistan,Version1,approved,7,Services and applications,28,21b,Digital identity management of individuals for health,2.0,2.0,2.0
+AFG,Afghanistan,Version1,approved,7,Services and applications,29,21c,Digital identity management of individuals for health,2.0,2.0,2.0
+AFG,Afghanistan,Version1,approved,7,Services and applications,34,22,Secure Patient Feedback Systems,,2.0,2.0
+AFG,Afghanistan,Version1,approved,7,Services and applications,35,23,Population health management contribution of digital health,,2.0,2.0
+BHR,Bahrain,2023,platform_prepopulated,1,Leadership and governance,1,1,Digital health prioritized at the national level through dedicated bodies / mechanisms for governance,,4.0,4.0
+BHR,Bahrain,2023,platform_prepopulated,1,Leadership and governance,2,2,Digital Health prioritized at the national level through planning,,4.0,4.0
+BHR,Bahrain,2023,platform_prepopulated,1,Leadership and governance,30,2a,Health is prioritized in national digital transformation and data governance policies,,4.0,4.0
+BHR,Bahrain,2023,platform_prepopulated,1,Leadership and governance,31,3,Readiness for emerging technologies adoption and governance,,4.0,4.0
+BHR,Bahrain,2023,platform_prepopulated,1,Leadership and governance,32,4,"Diversity, Equity, and human rights analysis, planning and monitoring included in national digital health strategies and plans",4.0,4.0,4.0
+BHR,Bahrain,2023,platform_prepopulated,1,Leadership and governance,33,4a,Gender considerations accounted for in digital health strategies and digital health governance,,4.0,4.0
+BHR,Bahrain,2023,platform_prepopulated,2,Strategy and investment,3,5,National eHealth/ Digital Health Strategy or Framework,,,
+BHR,Bahrain,2023,platform_prepopulated,2,Strategy and investment,37,5a,National digital strategy alignment with Universal Health Coverage (UHC) Core Components,,,
+BHR,Bahrain,2023,platform_prepopulated,2,Strategy and investment,4,6,Public funding for digital health,,,
+BHR,Bahrain,2023,platform_prepopulated,2,Strategy and investment,38,6a,Private sector participation and investments in digital health,2.0,,
+BHR,Bahrain,2023,platform_prepopulated,3,"Legislation, policy and compliance",5,7,Legal Framework for Data Protection (Security/ Cybersecurity),4.0,3.33,4.0
+BHR,Bahrain,2023,platform_prepopulated,3,"Legislation, policy and compliance",6,8,"Laws or Regulations for privacy, consent, confidentiality and access to health information (Privacy)",2.0,3.33,4.0
+BHR,Bahrain,2023,platform_prepopulated,3,"Legislation, policy and compliance",7,9,Protocol for regulating or certifying devices and/or health services- including provisions for AI and algorithms (at higher stages of maturity),4.0,3.33,4.0
+BHR,Bahrain,2023,platform_prepopulated,3,"Legislation, policy and compliance",36,9a,Protocol for regulating and certifying AI within health services,,3.33,4.0
+BHR,Bahrain,2023,platform_prepopulated,3,"Legislation, policy and compliance",8,10,Cross-border data security and sharing,,3.33,4.0
+BHR,Bahrain,2023,platform_prepopulated,4,Workforce,9,11,Digital health integrated in health and related professional pre-service training (prior to deployment),,,
+BHR,Bahrain,2023,platform_prepopulated,4,Workforce,10,12,Digital health integrated in health and related professional in-service training (after to deployment),,,
+BHR,Bahrain,2023,platform_prepopulated,4,Workforce,11,13,Training of digital health workforce,,,
+BHR,Bahrain,2023,platform_prepopulated,4,Workforce,12,14,Maturity of public sector digital health professional careers,,,
+BHR,Bahrain,2023,platform_prepopulated,5,Standards and interoperability,13,15,National digital health architecture and/or health information exchange,,,
+BHR,Bahrain,2023,platform_prepopulated,5,Standards and interoperability,14,16,Health information standards,,,
+BHR,Bahrain,2023,platform_prepopulated,6,Infrastructure,15,17,Network readiness,3.0,4.0,4.0
+BHR,Bahrain,2023,platform_prepopulated,6,Infrastructure,16,18,Planning and support for ongoing digital health infrastructure maintenance,5.0,4.0,4.0
+BHR,Bahrain,2023,platform_prepopulated,7,Services and applications,17,19,Nationally scaled digital health systems,,,
+BHR,Bahrain,2023,platform_prepopulated,7,Services and applications,18,20,"Digital identity management of service providers, administrators, and facilities for digital health, including location data for GIS mapping",,,
+BHR,Bahrain,2023,platform_prepopulated,7,Services and applications,19,21,Digital identity management of individuals for health,,,
+BHR,Bahrain,2023,platform_prepopulated,7,Services and applications,27,21a,Digital identity management of individuals for health,,,
+BHR,Bahrain,2023,platform_prepopulated,7,Services and applications,28,21b,Digital identity management of individuals for health,,,
+BHR,Bahrain,2023,platform_prepopulated,7,Services and applications,29,21c,Digital identity management of individuals for health,,,
+BHR,Bahrain,2023,platform_prepopulated,7,Services and applications,34,22,Secure Patient Feedback Systems,,,
+BHR,Bahrain,2023,platform_prepopulated,7,Services and applications,35,23,Population health management contribution of digital health,,,
+EGY,Egypt,2023,approved,1,Leadership and governance,1,1,Digital health prioritized at the national level through dedicated bodies / mechanisms for governance,2.0,2.0,2.0
+EGY,Egypt,2023,approved,1,Leadership and governance,2,2,Digital Health prioritized at the national level through planning,2.0,2.0,2.0
+EGY,Egypt,2023,approved,1,Leadership and governance,30,2a,Health is prioritized in national digital transformation and data governance policies,2.0,2.0,2.0
+EGY,Egypt,2023,approved,1,Leadership and governance,31,3,Readiness for emerging technologies adoption and governance,1.0,2.0,2.0
+EGY,Egypt,2023,approved,1,Leadership and governance,32,4,"Diversity, Equity, and human rights analysis, planning and monitoring included in national digital health strategies and plans",3.0,2.0,2.0
+EGY,Egypt,2023,approved,1,Leadership and governance,33,4a,Gender considerations accounted for in digital health strategies and digital health governance,3.0,2.0,2.0
+EGY,Egypt,2023,approved,2,Strategy and investment,3,5,National eHealth/ Digital Health Strategy or Framework,1.0,1.5,2.0
+EGY,Egypt,2023,approved,2,Strategy and investment,37,5a,National digital strategy alignment with Universal Health Coverage (UHC) Core Components,1.0,1.5,2.0
+EGY,Egypt,2023,approved,2,Strategy and investment,4,6,Public funding for digital health,2.0,1.5,2.0
+EGY,Egypt,2023,approved,2,Strategy and investment,38,6a,Private sector participation and investments in digital health,3.0,1.5,2.0
+EGY,Egypt,2023,approved,3,"Legislation, policy and compliance",5,7,Legal Framework for Data Protection (Security/ Cybersecurity),3.0,3.5,4.0
+EGY,Egypt,2023,approved,3,"Legislation, policy and compliance",6,8,"Laws or Regulations for privacy, consent, confidentiality and access to health information (Privacy)",4.0,3.5,4.0
+EGY,Egypt,2023,approved,3,"Legislation, policy and compliance",7,9,Protocol for regulating or certifying devices and/or health services- including provisions for AI and algorithms (at higher stages of maturity),2.0,3.5,4.0
+EGY,Egypt,2023,approved,3,"Legislation, policy and compliance",36,9a,Protocol for regulating and certifying AI within health services,1.0,3.5,4.0
+EGY,Egypt,2023,approved,3,"Legislation, policy and compliance",8,10,Cross-border data security and sharing,5.0,3.5,4.0
+EGY,Egypt,2023,approved,4,Workforce,9,11,Digital health integrated in health and related professional pre-service training (prior to deployment),1.0,2.25,3.0
+EGY,Egypt,2023,approved,4,Workforce,10,12,Digital health integrated in health and related professional in-service training (after to deployment),3.0,2.25,3.0
+EGY,Egypt,2023,approved,4,Workforce,11,13,Training of digital health workforce,4.0,2.25,3.0
+EGY,Egypt,2023,approved,4,Workforce,12,14,Maturity of public sector digital health professional careers,1.0,2.25,3.0
+EGY,Egypt,2023,approved,5,Standards and interoperability,13,15,National digital health architecture and/or health information exchange,1.0,1.5,2.0
+EGY,Egypt,2023,approved,5,Standards and interoperability,14,16,Health information standards,2.0,1.5,2.0
+EGY,Egypt,2023,approved,6,Infrastructure,15,17,Network readiness,3.0,3.0,3.0
+EGY,Egypt,2023,approved,6,Infrastructure,16,18,Planning and support for ongoing digital health infrastructure maintenance,3.0,3.0,3.0
+EGY,Egypt,2023,approved,7,Services and applications,17,19,Nationally scaled digital health systems,3.0,3.0,3.0
+EGY,Egypt,2023,approved,7,Services and applications,18,20,"Digital identity management of service providers, administrators, and facilities for digital health, including location data for GIS mapping",3.0,3.0,3.0
+EGY,Egypt,2023,approved,7,Services and applications,19,21,Digital identity management of individuals for health,3.0,3.0,3.0
+EGY,Egypt,2023,approved,7,Services and applications,27,21a,Digital identity management of individuals for health,3.0,3.0,3.0
+EGY,Egypt,2023,approved,7,Services and applications,28,21b,Digital identity management of individuals for health,5.0,3.0,3.0
+EGY,Egypt,2023,approved,7,Services and applications,29,21c,Digital identity management of individuals for health,5.0,3.0,3.0
+EGY,Egypt,2023,approved,7,Services and applications,34,22,Secure Patient Feedback Systems,3.0,3.0,3.0
+EGY,Egypt,2023,approved,7,Services and applications,35,23,Population health management contribution of digital health,3.0,3.0,3.0
+IRN,"Iran, Islamic Republic of",2023,platform_prepopulated,1,Leadership and governance,1,1,Digital health prioritized at the national level through dedicated bodies / mechanisms for governance,,4.0,4.0
+IRN,"Iran, Islamic Republic of",2023,platform_prepopulated,1,Leadership and governance,2,2,Digital Health prioritized at the national level through planning,,4.0,4.0
+IRN,"Iran, Islamic Republic of",2023,platform_prepopulated,1,Leadership and governance,30,2a,Health is prioritized in national digital transformation and data governance policies,,4.0,4.0
+IRN,"Iran, Islamic Republic of",2023,platform_prepopulated,1,Leadership and governance,31,3,Readiness for emerging technologies adoption and governance,,4.0,4.0
+IRN,"Iran, Islamic Republic of",2023,platform_prepopulated,1,Leadership and governance,32,4,"Diversity, Equity, and human rights analysis, planning and monitoring included in national digital health strategies and plans",4.0,4.0,4.0
+IRN,"Iran, Islamic Republic of",2023,platform_prepopulated,1,Leadership and governance,33,4a,Gender considerations accounted for in digital health strategies and digital health governance,,4.0,4.0
+IRN,"Iran, Islamic Republic of",2023,platform_prepopulated,2,Strategy and investment,3,5,National eHealth/ Digital Health Strategy or Framework,,,
+IRN,"Iran, Islamic Republic of",2023,platform_prepopulated,2,Strategy and investment,37,5a,National digital strategy alignment with Universal Health Coverage (UHC) Core Components,,,
+IRN,"Iran, Islamic Republic of",2023,platform_prepopulated,2,Strategy and investment,4,6,Public funding for digital health,,,
+IRN,"Iran, Islamic Republic of",2023,platform_prepopulated,2,Strategy and investment,38,6a,Private sector participation and investments in digital health,2.0,,
+IRN,"Iran, Islamic Republic of",2023,platform_prepopulated,3,"Legislation, policy and compliance",5,7,Legal Framework for Data Protection (Security/ Cybersecurity),5.0,2.67,3.0
+IRN,"Iran, Islamic Republic of",2023,platform_prepopulated,3,"Legislation, policy and compliance",6,8,"Laws or Regulations for privacy, consent, confidentiality and access to health information (Privacy)",1.0,2.67,3.0
+IRN,"Iran, Islamic Republic of",2023,platform_prepopulated,3,"Legislation, policy and compliance",7,9,Protocol for regulating or certifying devices and/or health services- including provisions for AI and algorithms (at higher stages of maturity),2.0,2.67,3.0
+IRN,"Iran, Islamic Republic of",2023,platform_prepopulated,3,"Legislation, policy and compliance",36,9a,Protocol for regulating and certifying AI within health services,,2.67,3.0
+IRN,"Iran, Islamic Republic of",2023,platform_prepopulated,3,"Legislation, policy and compliance",8,10,Cross-border data security and sharing,,2.67,3.0
+IRN,"Iran, Islamic Republic of",2023,platform_prepopulated,4,Workforce,9,11,Digital health integrated in health and related professional pre-service training (prior to deployment),,,
+IRN,"Iran, Islamic Republic of",2023,platform_prepopulated,4,Workforce,10,12,Digital health integrated in health and related professional in-service training (after to deployment),,,
+IRN,"Iran, Islamic Republic of",2023,platform_prepopulated,4,Workforce,11,13,Training of digital health workforce,,,
+IRN,"Iran, Islamic Republic of",2023,platform_prepopulated,4,Workforce,12,14,Maturity of public sector digital health professional careers,,,
+IRN,"Iran, Islamic Republic of",2023,platform_prepopulated,5,Standards and interoperability,13,15,National digital health architecture and/or health information exchange,,,
+IRN,"Iran, Islamic Republic of",2023,platform_prepopulated,5,Standards and interoperability,14,16,Health information standards,,,
+IRN,"Iran, Islamic Republic of",2023,platform_prepopulated,6,Infrastructure,15,17,Network readiness,3.0,3.5,4.0
+IRN,"Iran, Islamic Republic of",2023,platform_prepopulated,6,Infrastructure,16,18,Planning and support for ongoing digital health infrastructure maintenance,4.0,3.5,4.0
+IRN,"Iran, Islamic Republic of",2023,platform_prepopulated,7,Services and applications,17,19,Nationally scaled digital health systems,,,
+IRN,"Iran, Islamic Republic of",2023,platform_prepopulated,7,Services and applications,18,20,"Digital identity management of service providers, administrators, and facilities for digital health, including location data for GIS mapping",,,
+IRN,"Iran, Islamic Republic of",2023,platform_prepopulated,7,Services and applications,19,21,Digital identity management of individuals for health,,,
+IRN,"Iran, Islamic Republic of",2023,platform_prepopulated,7,Services and applications,27,21a,Digital identity management of individuals for health,,,
+IRN,"Iran, Islamic Republic of",2023,platform_prepopulated,7,Services and applications,28,21b,Digital identity management of individuals for health,,,
+IRN,"Iran, Islamic Republic of",2023,platform_prepopulated,7,Services and applications,29,21c,Digital identity management of individuals for health,,,
+IRN,"Iran, Islamic Republic of",2023,platform_prepopulated,7,Services and applications,34,22,Secure Patient Feedback Systems,,,
+IRN,"Iran, Islamic Republic of",2023,platform_prepopulated,7,Services and applications,35,23,Population health management contribution of digital health,,,
+IRQ,Iraq,2023,approved,1,Leadership and governance,1,1,Digital health prioritized at the national level through dedicated bodies / mechanisms for governance,2.0,1.25,2.0
+IRQ,Iraq,2023,approved,1,Leadership and governance,2,2,Digital Health prioritized at the national level through planning,1.0,1.25,2.0
+IRQ,Iraq,2023,approved,1,Leadership and governance,30,2a,Health is prioritized in national digital transformation and data governance policies,2.0,1.25,2.0
+IRQ,Iraq,2023,approved,1,Leadership and governance,31,3,Readiness for emerging technologies adoption and governance,1.0,1.25,2.0
+IRQ,Iraq,2023,approved,1,Leadership and governance,32,4,"Diversity, Equity, and human rights analysis, planning and monitoring included in national digital health strategies and plans",1.0,1.25,2.0
+IRQ,Iraq,2023,approved,1,Leadership and governance,33,4a,Gender considerations accounted for in digital health strategies and digital health governance,1.0,1.25,2.0
+IRQ,Iraq,2023,approved,2,Strategy and investment,3,5,National eHealth/ Digital Health Strategy or Framework,1.0,1.0,1.0
+IRQ,Iraq,2023,approved,2,Strategy and investment,37,5a,National digital strategy alignment with Universal Health Coverage (UHC) Core Components,1.0,1.0,1.0
+IRQ,Iraq,2023,approved,2,Strategy and investment,4,6,Public funding for digital health,1.0,1.0,1.0
+IRQ,Iraq,2023,approved,2,Strategy and investment,38,6a,Private sector participation and investments in digital health,2.0,1.0,1.0
+IRQ,Iraq,2023,approved,3,"Legislation, policy and compliance",5,7,Legal Framework for Data Protection (Security/ Cybersecurity),2.0,1.25,2.0
+IRQ,Iraq,2023,approved,3,"Legislation, policy and compliance",6,8,"Laws or Regulations for privacy, consent, confidentiality and access to health information (Privacy)",1.0,1.25,2.0
+IRQ,Iraq,2023,approved,3,"Legislation, policy and compliance",7,9,Protocol for regulating or certifying devices and/or health services- including provisions for AI and algorithms (at higher stages of maturity),1.0,1.25,2.0
+IRQ,Iraq,2023,approved,3,"Legislation, policy and compliance",36,9a,Protocol for regulating and certifying AI within health services,1.0,1.25,2.0
+IRQ,Iraq,2023,approved,3,"Legislation, policy and compliance",8,10,Cross-border data security and sharing,1.0,1.25,2.0
+IRQ,Iraq,2023,approved,4,Workforce,9,11,Digital health integrated in health and related professional pre-service training (prior to deployment),1.0,1.0,1.0
+IRQ,Iraq,2023,approved,4,Workforce,10,12,Digital health integrated in health and related professional in-service training (after to deployment),1.0,1.0,1.0
+IRQ,Iraq,2023,approved,4,Workforce,11,13,Training of digital health workforce,1.0,1.0,1.0
+IRQ,Iraq,2023,approved,4,Workforce,12,14,Maturity of public sector digital health professional careers,1.0,1.0,1.0
+IRQ,Iraq,2023,approved,5,Standards and interoperability,13,15,National digital health architecture and/or health information exchange,1.0,1.0,1.0
+IRQ,Iraq,2023,approved,5,Standards and interoperability,14,16,Health information standards,1.0,1.0,1.0
+IRQ,Iraq,2023,approved,6,Infrastructure,15,17,Network readiness,,1.0,1.0
+IRQ,Iraq,2023,approved,6,Infrastructure,16,18,Planning and support for ongoing digital health infrastructure maintenance,1.0,1.0,1.0
+IRQ,Iraq,2023,approved,7,Services and applications,17,19,Nationally scaled digital health systems,2.0,1.4,2.0
+IRQ,Iraq,2023,approved,7,Services and applications,18,20,"Digital identity management of service providers, administrators, and facilities for digital health, including location data for GIS mapping",2.0,1.4,2.0
+IRQ,Iraq,2023,approved,7,Services and applications,19,21,Digital identity management of individuals for health,1.0,1.4,2.0
+IRQ,Iraq,2023,approved,7,Services and applications,27,21a,Digital identity management of individuals for health,1.0,1.4,2.0
+IRQ,Iraq,2023,approved,7,Services and applications,28,21b,Digital identity management of individuals for health,1.0,1.4,2.0
+IRQ,Iraq,2023,approved,7,Services and applications,29,21c,Digital identity management of individuals for health,1.0,1.4,2.0
+IRQ,Iraq,2023,approved,7,Services and applications,34,22,Secure Patient Feedback Systems,1.0,1.4,2.0
+IRQ,Iraq,2023,approved,7,Services and applications,35,23,Population health management contribution of digital health,1.0,1.4,2.0
+JOR,Jordan,2023,submitted_pending,1,Leadership and governance,1,1,Digital health prioritized at the national level through dedicated bodies / mechanisms for governance,1.0,2.25,3.0
+JOR,Jordan,2023,submitted_pending,1,Leadership and governance,2,2,Digital Health prioritized at the national level through planning,3.0,2.25,3.0
+JOR,Jordan,2023,submitted_pending,1,Leadership and governance,30,2a,Health is prioritized in national digital transformation and data governance policies,5.0,2.25,3.0
+JOR,Jordan,2023,submitted_pending,1,Leadership and governance,31,3,Readiness for emerging technologies adoption and governance,2.0,2.25,3.0
+JOR,Jordan,2023,submitted_pending,1,Leadership and governance,32,4,"Diversity, Equity, and human rights analysis, planning and monitoring included in national digital health strategies and plans",3.0,2.25,3.0
+JOR,Jordan,2023,submitted_pending,1,Leadership and governance,33,4a,Gender considerations accounted for in digital health strategies and digital health governance,5.0,2.25,3.0
+JOR,Jordan,2023,submitted_pending,2,Strategy and investment,3,5,National eHealth/ Digital Health Strategy or Framework,,2.0,2.0
+JOR,Jordan,2023,submitted_pending,2,Strategy and investment,37,5a,National digital strategy alignment with Universal Health Coverage (UHC) Core Components,5.0,2.0,2.0
+JOR,Jordan,2023,submitted_pending,2,Strategy and investment,4,6,Public funding for digital health,2.0,2.0,2.0
+JOR,Jordan,2023,submitted_pending,2,Strategy and investment,38,6a,Private sector participation and investments in digital health,2.0,2.0,2.0
+JOR,Jordan,2023,submitted_pending,3,"Legislation, policy and compliance",5,7,Legal Framework for Data Protection (Security/ Cybersecurity),5.0,3.0,3.0
+JOR,Jordan,2023,submitted_pending,3,"Legislation, policy and compliance",6,8,"Laws or Regulations for privacy, consent, confidentiality and access to health information (Privacy)",2.0,3.0,3.0
+JOR,Jordan,2023,submitted_pending,3,"Legislation, policy and compliance",7,9,Protocol for regulating or certifying devices and/or health services- including provisions for AI and algorithms (at higher stages of maturity),1.0,3.0,3.0
+JOR,Jordan,2023,submitted_pending,3,"Legislation, policy and compliance",36,9a,Protocol for regulating and certifying AI within health services,1.0,3.0,3.0
+JOR,Jordan,2023,submitted_pending,3,"Legislation, policy and compliance",8,10,Cross-border data security and sharing,4.0,3.0,3.0
+JOR,Jordan,2023,submitted_pending,4,Workforce,9,11,Digital health integrated in health and related professional pre-service training (prior to deployment),5.0,2.25,3.0
+JOR,Jordan,2023,submitted_pending,4,Workforce,10,12,Digital health integrated in health and related professional in-service training (after to deployment),1.0,2.25,3.0
+JOR,Jordan,2023,submitted_pending,4,Workforce,11,13,Training of digital health workforce,2.0,2.25,3.0
+JOR,Jordan,2023,submitted_pending,4,Workforce,12,14,Maturity of public sector digital health professional careers,1.0,2.25,3.0
+JOR,Jordan,2023,submitted_pending,5,Standards and interoperability,13,15,National digital health architecture and/or health information exchange,2.0,1.5,2.0
+JOR,Jordan,2023,submitted_pending,5,Standards and interoperability,14,16,Health information standards,1.0,1.5,2.0
+JOR,Jordan,2023,submitted_pending,6,Infrastructure,15,17,Network readiness,4.0,3.0,3.0
+JOR,Jordan,2023,submitted_pending,6,Infrastructure,16,18,Planning and support for ongoing digital health infrastructure maintenance,2.0,3.0,3.0
+JOR,Jordan,2023,submitted_pending,7,Services and applications,17,19,Nationally scaled digital health systems,2.0,4.0,4.0
+JOR,Jordan,2023,submitted_pending,7,Services and applications,18,20,"Digital identity management of service providers, administrators, and facilities for digital health, including location data for GIS mapping",5.0,4.0,4.0
+JOR,Jordan,2023,submitted_pending,7,Services and applications,19,21,Digital identity management of individuals for health,4.0,4.0,4.0
+JOR,Jordan,2023,submitted_pending,7,Services and applications,27,21a,Digital identity management of individuals for health,3.0,4.0,4.0
+JOR,Jordan,2023,submitted_pending,7,Services and applications,28,21b,Digital identity management of individuals for health,5.0,4.0,4.0
+JOR,Jordan,2023,submitted_pending,7,Services and applications,29,21c,Digital identity management of individuals for health,5.0,4.0,4.0
+JOR,Jordan,2023,submitted_pending,7,Services and applications,34,22,Secure Patient Feedback Systems,4.0,4.0,4.0
+JOR,Jordan,2023,submitted_pending,7,Services and applications,35,23,Population health management contribution of digital health,5.0,4.0,4.0
+JOR,Jordan,Version1,approved,1,Leadership and governance,1,1,Digital health prioritized at the national level through dedicated bodies / mechanisms for governance,5.0,5.0,5.0
+JOR,Jordan,Version1,approved,1,Leadership and governance,2,2,Digital Health prioritized at the national level through planning,5.0,5.0,5.0
+JOR,Jordan,Version1,approved,1,Leadership and governance,30,2a,Health is prioritized in national digital transformation and data governance policies,,5.0,5.0
+JOR,Jordan,Version1,approved,1,Leadership and governance,31,3,Readiness for emerging technologies adoption and governance,,5.0,5.0
+JOR,Jordan,Version1,approved,1,Leadership and governance,32,4,"Diversity, Equity, and human rights analysis, planning and monitoring included in national digital health strategies and plans",,5.0,5.0
+JOR,Jordan,Version1,approved,1,Leadership and governance,33,4a,Gender considerations accounted for in digital health strategies and digital health governance,,5.0,5.0
+JOR,Jordan,Version1,approved,2,Strategy and investment,3,5,National eHealth/ Digital Health Strategy or Framework,5.0,4.0,4.0
+JOR,Jordan,Version1,approved,2,Strategy and investment,37,5a,National digital strategy alignment with Universal Health Coverage (UHC) Core Components,,4.0,4.0
+JOR,Jordan,Version1,approved,2,Strategy and investment,4,6,Public funding for digital health,3.0,4.0,4.0
+JOR,Jordan,Version1,approved,2,Strategy and investment,38,6a,Private sector participation and investments in digital health,,4.0,4.0
+JOR,Jordan,Version1,approved,3,"Legislation, policy and compliance",5,7,Legal Framework for Data Protection (Security/ Cybersecurity),5.0,3.5,4.0
+JOR,Jordan,Version1,approved,3,"Legislation, policy and compliance",6,8,"Laws or Regulations for privacy, consent, confidentiality and access to health information (Privacy)",2.0,3.5,4.0
+JOR,Jordan,Version1,approved,3,"Legislation, policy and compliance",7,9,Protocol for regulating or certifying devices and/or health services- including provisions for AI and algorithms (at higher stages of maturity),2.0,3.5,4.0
+JOR,Jordan,Version1,approved,3,"Legislation, policy and compliance",36,9a,Protocol for regulating and certifying AI within health services,,3.5,4.0
+JOR,Jordan,Version1,approved,3,"Legislation, policy and compliance",8,10,Cross-border data security and sharing,5.0,3.5,4.0
+JOR,Jordan,Version1,approved,4,Workforce,9,11,Digital health integrated in health and related professional pre-service training (prior to deployment),1.0,1.5,2.0
+JOR,Jordan,Version1,approved,4,Workforce,10,12,Digital health integrated in health and related professional in-service training (after to deployment),1.0,1.5,2.0
+JOR,Jordan,Version1,approved,4,Workforce,11,13,Training of digital health workforce,2.0,1.5,2.0
+JOR,Jordan,Version1,approved,4,Workforce,12,14,Maturity of public sector digital health professional careers,2.0,1.5,2.0
+JOR,Jordan,Version1,approved,5,Standards and interoperability,13,15,National digital health architecture and/or health information exchange,2.0,2.5,3.0
+JOR,Jordan,Version1,approved,5,Standards and interoperability,14,16,Health information standards,3.0,2.5,3.0
+JOR,Jordan,Version1,approved,6,Infrastructure,15,17,Network readiness,3.0,4.0,4.0
+JOR,Jordan,Version1,approved,6,Infrastructure,16,18,Planning and support for ongoing digital health infrastructure maintenance,5.0,4.0,4.0
+JOR,Jordan,Version1,approved,7,Services and applications,17,19,Nationally scaled digital health systems,4.0,3.67,4.0
+JOR,Jordan,Version1,approved,7,Services and applications,18,20,"Digital identity management of service providers, administrators, and facilities for digital health, including location data for GIS mapping",4.0,3.67,4.0
+JOR,Jordan,Version1,approved,7,Services and applications,19,21,Digital identity management of individuals for health,3.0,3.67,4.0
+JOR,Jordan,Version1,approved,7,Services and applications,27,21a,Digital identity management of individuals for health,4.0,3.67,4.0
+JOR,Jordan,Version1,approved,7,Services and applications,28,21b,Digital identity management of individuals for health,5.0,3.67,4.0
+JOR,Jordan,Version1,approved,7,Services and applications,29,21c,Digital identity management of individuals for health,5.0,3.67,4.0
+JOR,Jordan,Version1,approved,7,Services and applications,34,22,Secure Patient Feedback Systems,,3.67,4.0
+JOR,Jordan,Version1,approved,7,Services and applications,35,23,Population health management contribution of digital health,,3.67,4.0
+KWT,Kuwait,2023,platform_prepopulated,1,Leadership and governance,1,1,Digital health prioritized at the national level through dedicated bodies / mechanisms for governance,,4.0,4.0
+KWT,Kuwait,2023,platform_prepopulated,1,Leadership and governance,2,2,Digital Health prioritized at the national level through planning,,4.0,4.0
+KWT,Kuwait,2023,platform_prepopulated,1,Leadership and governance,30,2a,Health is prioritized in national digital transformation and data governance policies,,4.0,4.0
+KWT,Kuwait,2023,platform_prepopulated,1,Leadership and governance,31,3,Readiness for emerging technologies adoption and governance,,4.0,4.0
+KWT,Kuwait,2023,platform_prepopulated,1,Leadership and governance,32,4,"Diversity, Equity, and human rights analysis, planning and monitoring included in national digital health strategies and plans",4.0,4.0,4.0
+KWT,Kuwait,2023,platform_prepopulated,1,Leadership and governance,33,4a,Gender considerations accounted for in digital health strategies and digital health governance,,4.0,4.0
+KWT,Kuwait,2023,platform_prepopulated,2,Strategy and investment,3,5,National eHealth/ Digital Health Strategy or Framework,,,
+KWT,Kuwait,2023,platform_prepopulated,2,Strategy and investment,37,5a,National digital strategy alignment with Universal Health Coverage (UHC) Core Components,,,
+KWT,Kuwait,2023,platform_prepopulated,2,Strategy and investment,4,6,Public funding for digital health,,,
+KWT,Kuwait,2023,platform_prepopulated,2,Strategy and investment,38,6a,Private sector participation and investments in digital health,2.0,,
+KWT,Kuwait,2023,platform_prepopulated,3,"Legislation, policy and compliance",5,7,Legal Framework for Data Protection (Security/ Cybersecurity),4.0,3.0,3.0
+KWT,Kuwait,2023,platform_prepopulated,3,"Legislation, policy and compliance",6,8,"Laws or Regulations for privacy, consent, confidentiality and access to health information (Privacy)",3.0,3.0,3.0
+KWT,Kuwait,2023,platform_prepopulated,3,"Legislation, policy and compliance",7,9,Protocol for regulating or certifying devices and/or health services- including provisions for AI and algorithms (at higher stages of maturity),2.0,3.0,3.0
+KWT,Kuwait,2023,platform_prepopulated,3,"Legislation, policy and compliance",36,9a,Protocol for regulating and certifying AI within health services,,3.0,3.0
+KWT,Kuwait,2023,platform_prepopulated,3,"Legislation, policy and compliance",8,10,Cross-border data security and sharing,,3.0,3.0
+KWT,Kuwait,2023,platform_prepopulated,4,Workforce,9,11,Digital health integrated in health and related professional pre-service training (prior to deployment),,,
+KWT,Kuwait,2023,platform_prepopulated,4,Workforce,10,12,Digital health integrated in health and related professional in-service training (after to deployment),,,
+KWT,Kuwait,2023,platform_prepopulated,4,Workforce,11,13,Training of digital health workforce,,,
+KWT,Kuwait,2023,platform_prepopulated,4,Workforce,12,14,Maturity of public sector digital health professional careers,,,
+KWT,Kuwait,2023,platform_prepopulated,5,Standards and interoperability,13,15,National digital health architecture and/or health information exchange,,,
+KWT,Kuwait,2023,platform_prepopulated,5,Standards and interoperability,14,16,Health information standards,,,
+KWT,Kuwait,2023,platform_prepopulated,6,Infrastructure,15,17,Network readiness,3.0,3.5,4.0
+KWT,Kuwait,2023,platform_prepopulated,6,Infrastructure,16,18,Planning and support for ongoing digital health infrastructure maintenance,4.0,3.5,4.0
+KWT,Kuwait,2023,platform_prepopulated,7,Services and applications,17,19,Nationally scaled digital health systems,,,
+KWT,Kuwait,2023,platform_prepopulated,7,Services and applications,18,20,"Digital identity management of service providers, administrators, and facilities for digital health, including location data for GIS mapping",,,
+KWT,Kuwait,2023,platform_prepopulated,7,Services and applications,19,21,Digital identity management of individuals for health,,,
+KWT,Kuwait,2023,platform_prepopulated,7,Services and applications,27,21a,Digital identity management of individuals for health,,,
+KWT,Kuwait,2023,platform_prepopulated,7,Services and applications,28,21b,Digital identity management of individuals for health,,,
+KWT,Kuwait,2023,platform_prepopulated,7,Services and applications,29,21c,Digital identity management of individuals for health,,,
+KWT,Kuwait,2023,platform_prepopulated,7,Services and applications,34,22,Secure Patient Feedback Systems,,,
+KWT,Kuwait,2023,platform_prepopulated,7,Services and applications,35,23,Population health management contribution of digital health,,,
+KWT,Kuwait,Version1,approved,1,Leadership and governance,1,1,Digital health prioritized at the national level through dedicated bodies / mechanisms for governance,1.0,1.5,2.0
+KWT,Kuwait,Version1,approved,1,Leadership and governance,2,2,Digital Health prioritized at the national level through planning,2.0,1.5,2.0
+KWT,Kuwait,Version1,approved,1,Leadership and governance,30,2a,Health is prioritized in national digital transformation and data governance policies,,1.5,2.0
+KWT,Kuwait,Version1,approved,1,Leadership and governance,31,3,Readiness for emerging technologies adoption and governance,,1.5,2.0
+KWT,Kuwait,Version1,approved,1,Leadership and governance,32,4,"Diversity, Equity, and human rights analysis, planning and monitoring included in national digital health strategies and plans",,1.5,2.0
+KWT,Kuwait,Version1,approved,1,Leadership and governance,33,4a,Gender considerations accounted for in digital health strategies and digital health governance,,1.5,2.0
+KWT,Kuwait,Version1,approved,2,Strategy and investment,3,5,National eHealth/ Digital Health Strategy or Framework,1.0,2.0,2.0
+KWT,Kuwait,Version1,approved,2,Strategy and investment,37,5a,National digital strategy alignment with Universal Health Coverage (UHC) Core Components,,2.0,2.0
+KWT,Kuwait,Version1,approved,2,Strategy and investment,4,6,Public funding for digital health,3.0,2.0,2.0
+KWT,Kuwait,Version1,approved,2,Strategy and investment,38,6a,Private sector participation and investments in digital health,,2.0,2.0
+KWT,Kuwait,Version1,approved,3,"Legislation, policy and compliance",5,7,Legal Framework for Data Protection (Security/ Cybersecurity),4.0,2.5,3.0
+KWT,Kuwait,Version1,approved,3,"Legislation, policy and compliance",6,8,"Laws or Regulations for privacy, consent, confidentiality and access to health information (Privacy)",3.0,2.5,3.0
+KWT,Kuwait,Version1,approved,3,"Legislation, policy and compliance",7,9,Protocol for regulating or certifying devices and/or health services- including provisions for AI and algorithms (at higher stages of maturity),1.0,2.5,3.0
+KWT,Kuwait,Version1,approved,3,"Legislation, policy and compliance",36,9a,Protocol for regulating and certifying AI within health services,,2.5,3.0
+KWT,Kuwait,Version1,approved,3,"Legislation, policy and compliance",8,10,Cross-border data security and sharing,2.0,2.5,3.0
+KWT,Kuwait,Version1,approved,4,Workforce,9,11,Digital health integrated in health and related professional pre-service training (prior to deployment),1.0,2.75,3.0
+KWT,Kuwait,Version1,approved,4,Workforce,10,12,Digital health integrated in health and related professional in-service training (after to deployment),5.0,2.75,3.0
+KWT,Kuwait,Version1,approved,4,Workforce,11,13,Training of digital health workforce,4.0,2.75,3.0
+KWT,Kuwait,Version1,approved,4,Workforce,12,14,Maturity of public sector digital health professional careers,1.0,2.75,3.0
+KWT,Kuwait,Version1,approved,5,Standards and interoperability,13,15,National digital health architecture and/or health information exchange,1.0,1.5,2.0
+KWT,Kuwait,Version1,approved,5,Standards and interoperability,14,16,Health information standards,2.0,1.5,2.0
+KWT,Kuwait,Version1,approved,6,Infrastructure,15,17,Network readiness,3.0,2.0,2.0
+KWT,Kuwait,Version1,approved,6,Infrastructure,16,18,Planning and support for ongoing digital health infrastructure maintenance,1.0,2.0,2.0
+KWT,Kuwait,Version1,approved,7,Services and applications,17,19,Nationally scaled digital health systems,2.0,3.67,4.0
+KWT,Kuwait,Version1,approved,7,Services and applications,18,20,"Digital identity management of service providers, administrators, and facilities for digital health, including location data for GIS mapping",4.0,3.67,4.0
+KWT,Kuwait,Version1,approved,7,Services and applications,19,21,Digital identity management of individuals for health,5.0,3.67,4.0
+KWT,Kuwait,Version1,approved,7,Services and applications,27,21a,Digital identity management of individuals for health,5.0,3.67,4.0
+KWT,Kuwait,Version1,approved,7,Services and applications,28,21b,Digital identity management of individuals for health,5.0,3.67,4.0
+KWT,Kuwait,Version1,approved,7,Services and applications,29,21c,Digital identity management of individuals for health,5.0,3.67,4.0
+KWT,Kuwait,Version1,approved,7,Services and applications,34,22,Secure Patient Feedback Systems,,3.67,4.0
+KWT,Kuwait,Version1,approved,7,Services and applications,35,23,Population health management contribution of digital health,,3.67,4.0
+LBN,Lebanon,2023,platform_prepopulated,1,Leadership and governance,1,1,Digital health prioritized at the national level through dedicated bodies / mechanisms for governance,,3.0,3.0
+LBN,Lebanon,2023,platform_prepopulated,1,Leadership and governance,2,2,Digital Health prioritized at the national level through planning,,3.0,3.0
+LBN,Lebanon,2023,platform_prepopulated,1,Leadership and governance,30,2a,Health is prioritized in national digital transformation and data governance policies,,3.0,3.0
+LBN,Lebanon,2023,platform_prepopulated,1,Leadership and governance,31,3,Readiness for emerging technologies adoption and governance,,3.0,3.0
+LBN,Lebanon,2023,platform_prepopulated,1,Leadership and governance,32,4,"Diversity, Equity, and human rights analysis, planning and monitoring included in national digital health strategies and plans",3.0,3.0,3.0
+LBN,Lebanon,2023,platform_prepopulated,1,Leadership and governance,33,4a,Gender considerations accounted for in digital health strategies and digital health governance,,3.0,3.0
+LBN,Lebanon,2023,platform_prepopulated,2,Strategy and investment,3,5,National eHealth/ Digital Health Strategy or Framework,,,
+LBN,Lebanon,2023,platform_prepopulated,2,Strategy and investment,37,5a,National digital strategy alignment with Universal Health Coverage (UHC) Core Components,,,
+LBN,Lebanon,2023,platform_prepopulated,2,Strategy and investment,4,6,Public funding for digital health,,,
+LBN,Lebanon,2023,platform_prepopulated,2,Strategy and investment,38,6a,Private sector participation and investments in digital health,3.0,,
+LBN,Lebanon,2023,platform_prepopulated,3,"Legislation, policy and compliance",5,7,Legal Framework for Data Protection (Security/ Cybersecurity),2.0,2.0,2.0
+LBN,Lebanon,2023,platform_prepopulated,3,"Legislation, policy and compliance",6,8,"Laws or Regulations for privacy, consent, confidentiality and access to health information (Privacy)",2.0,2.0,2.0
+LBN,Lebanon,2023,platform_prepopulated,3,"Legislation, policy and compliance",7,9,Protocol for regulating or certifying devices and/or health services- including provisions for AI and algorithms (at higher stages of maturity),2.0,2.0,2.0
+LBN,Lebanon,2023,platform_prepopulated,3,"Legislation, policy and compliance",36,9a,Protocol for regulating and certifying AI within health services,,2.0,2.0
+LBN,Lebanon,2023,platform_prepopulated,3,"Legislation, policy and compliance",8,10,Cross-border data security and sharing,,2.0,2.0
+LBN,Lebanon,2023,platform_prepopulated,4,Workforce,9,11,Digital health integrated in health and related professional pre-service training (prior to deployment),,,
+LBN,Lebanon,2023,platform_prepopulated,4,Workforce,10,12,Digital health integrated in health and related professional in-service training (after to deployment),,,
+LBN,Lebanon,2023,platform_prepopulated,4,Workforce,11,13,Training of digital health workforce,,,
+LBN,Lebanon,2023,platform_prepopulated,4,Workforce,12,14,Maturity of public sector digital health professional careers,,,
+LBN,Lebanon,2023,platform_prepopulated,5,Standards and interoperability,13,15,National digital health architecture and/or health information exchange,,,
+LBN,Lebanon,2023,platform_prepopulated,5,Standards and interoperability,14,16,Health information standards,,,
+LBN,Lebanon,2023,platform_prepopulated,6,Infrastructure,15,17,Network readiness,3.0,3.5,4.0
+LBN,Lebanon,2023,platform_prepopulated,6,Infrastructure,16,18,Planning and support for ongoing digital health infrastructure maintenance,4.0,3.5,4.0
+LBN,Lebanon,2023,platform_prepopulated,7,Services and applications,17,19,Nationally scaled digital health systems,,,
+LBN,Lebanon,2023,platform_prepopulated,7,Services and applications,18,20,"Digital identity management of service providers, administrators, and facilities for digital health, including location data for GIS mapping",,,
+LBN,Lebanon,2023,platform_prepopulated,7,Services and applications,19,21,Digital identity management of individuals for health,,,
+LBN,Lebanon,2023,platform_prepopulated,7,Services and applications,27,21a,Digital identity management of individuals for health,,,
+LBN,Lebanon,2023,platform_prepopulated,7,Services and applications,28,21b,Digital identity management of individuals for health,,,
+LBN,Lebanon,2023,platform_prepopulated,7,Services and applications,29,21c,Digital identity management of individuals for health,,,
+LBN,Lebanon,2023,platform_prepopulated,7,Services and applications,34,22,Secure Patient Feedback Systems,,,
+LBN,Lebanon,2023,platform_prepopulated,7,Services and applications,35,23,Population health management contribution of digital health,,,
+LBY,Libya,2023,platform_prepopulated,1,Leadership and governance,1,1,Digital health prioritized at the national level through dedicated bodies / mechanisms for governance,,,
+LBY,Libya,2023,platform_prepopulated,1,Leadership and governance,2,2,Digital Health prioritized at the national level through planning,,,
+LBY,Libya,2023,platform_prepopulated,1,Leadership and governance,30,2a,Health is prioritized in national digital transformation and data governance policies,,,
+LBY,Libya,2023,platform_prepopulated,1,Leadership and governance,31,3,Readiness for emerging technologies adoption and governance,,,
+LBY,Libya,2023,platform_prepopulated,1,Leadership and governance,32,4,"Diversity, Equity, and human rights analysis, planning and monitoring included in national digital health strategies and plans",,,
+LBY,Libya,2023,platform_prepopulated,1,Leadership and governance,33,4a,Gender considerations accounted for in digital health strategies and digital health governance,,,
+LBY,Libya,2023,platform_prepopulated,2,Strategy and investment,3,5,National eHealth/ Digital Health Strategy or Framework,,,
+LBY,Libya,2023,platform_prepopulated,2,Strategy and investment,37,5a,National digital strategy alignment with Universal Health Coverage (UHC) Core Components,,,
+LBY,Libya,2023,platform_prepopulated,2,Strategy and investment,4,6,Public funding for digital health,,,
+LBY,Libya,2023,platform_prepopulated,2,Strategy and investment,38,6a,Private sector participation and investments in digital health,,,
+LBY,Libya,2023,platform_prepopulated,3,"Legislation, policy and compliance",5,7,Legal Framework for Data Protection (Security/ Cybersecurity),2.0,2.0,2.0
+LBY,Libya,2023,platform_prepopulated,3,"Legislation, policy and compliance",6,8,"Laws or Regulations for privacy, consent, confidentiality and access to health information (Privacy)",,2.0,2.0
+LBY,Libya,2023,platform_prepopulated,3,"Legislation, policy and compliance",7,9,Protocol for regulating or certifying devices and/or health services- including provisions for AI and algorithms (at higher stages of maturity),,2.0,2.0
+LBY,Libya,2023,platform_prepopulated,3,"Legislation, policy and compliance",36,9a,Protocol for regulating and certifying AI within health services,,2.0,2.0
+LBY,Libya,2023,platform_prepopulated,3,"Legislation, policy and compliance",8,10,Cross-border data security and sharing,,2.0,2.0
+LBY,Libya,2023,platform_prepopulated,4,Workforce,9,11,Digital health integrated in health and related professional pre-service training (prior to deployment),,,
+LBY,Libya,2023,platform_prepopulated,4,Workforce,10,12,Digital health integrated in health and related professional in-service training (after to deployment),,,
+LBY,Libya,2023,platform_prepopulated,4,Workforce,11,13,Training of digital health workforce,,,
+LBY,Libya,2023,platform_prepopulated,4,Workforce,12,14,Maturity of public sector digital health professional careers,,,
+LBY,Libya,2023,platform_prepopulated,5,Standards and interoperability,13,15,National digital health architecture and/or health information exchange,,,
+LBY,Libya,2023,platform_prepopulated,5,Standards and interoperability,14,16,Health information standards,,,
+LBY,Libya,2023,platform_prepopulated,6,Infrastructure,15,17,Network readiness,,3.0,3.0
+LBY,Libya,2023,platform_prepopulated,6,Infrastructure,16,18,Planning and support for ongoing digital health infrastructure maintenance,3.0,3.0,3.0
+LBY,Libya,2023,platform_prepopulated,7,Services and applications,17,19,Nationally scaled digital health systems,,,
+LBY,Libya,2023,platform_prepopulated,7,Services and applications,18,20,"Digital identity management of service providers, administrators, and facilities for digital health, including location data for GIS mapping",,,
+LBY,Libya,2023,platform_prepopulated,7,Services and applications,19,21,Digital identity management of individuals for health,,,
+LBY,Libya,2023,platform_prepopulated,7,Services and applications,27,21a,Digital identity management of individuals for health,,,
+LBY,Libya,2023,platform_prepopulated,7,Services and applications,28,21b,Digital identity management of individuals for health,,,
+LBY,Libya,2023,platform_prepopulated,7,Services and applications,29,21c,Digital identity management of individuals for health,,,
+LBY,Libya,2023,platform_prepopulated,7,Services and applications,34,22,Secure Patient Feedback Systems,,,
+LBY,Libya,2023,platform_prepopulated,7,Services and applications,35,23,Population health management contribution of digital health,,,
+MAR,Morocco,2024,approved,1,Leadership and governance,1,1,Digital health prioritized at the national level through dedicated bodies / mechanisms for governance,2.0,2.75,3.0
+MAR,Morocco,2024,approved,1,Leadership and governance,2,2,Digital Health prioritized at the national level through planning,4.0,2.75,3.0
+MAR,Morocco,2024,approved,1,Leadership and governance,30,2a,Health is prioritized in national digital transformation and data governance policies,4.0,2.75,3.0
+MAR,Morocco,2024,approved,1,Leadership and governance,31,3,Readiness for emerging technologies adoption and governance,1.0,2.75,3.0
+MAR,Morocco,2024,approved,1,Leadership and governance,32,4,"Diversity, Equity, and human rights analysis, planning and monitoring included in national digital health strategies and plans",4.0,2.75,3.0
+MAR,Morocco,2024,approved,1,Leadership and governance,33,4a,Gender considerations accounted for in digital health strategies and digital health governance,3.0,2.75,3.0
+MAR,Morocco,2024,approved,2,Strategy and investment,3,5,National eHealth/ Digital Health Strategy or Framework,1.0,1.5,2.0
+MAR,Morocco,2024,approved,2,Strategy and investment,37,5a,National digital strategy alignment with Universal Health Coverage (UHC) Core Components,1.0,1.5,2.0
+MAR,Morocco,2024,approved,2,Strategy and investment,4,6,Public funding for digital health,2.0,1.5,2.0
+MAR,Morocco,2024,approved,2,Strategy and investment,38,6a,Private sector participation and investments in digital health,2.0,1.5,2.0
+MAR,Morocco,2024,approved,3,"Legislation, policy and compliance",5,7,Legal Framework for Data Protection (Security/ Cybersecurity),3.0,2.0,2.0
+MAR,Morocco,2024,approved,3,"Legislation, policy and compliance",6,8,"Laws or Regulations for privacy, consent, confidentiality and access to health information (Privacy)",3.0,2.0,2.0
+MAR,Morocco,2024,approved,3,"Legislation, policy and compliance",7,9,Protocol for regulating or certifying devices and/or health services- including provisions for AI and algorithms (at higher stages of maturity),1.0,2.0,2.0
+MAR,Morocco,2024,approved,3,"Legislation, policy and compliance",36,9a,Protocol for regulating and certifying AI within health services,1.0,2.0,2.0
+MAR,Morocco,2024,approved,3,"Legislation, policy and compliance",8,10,Cross-border data security and sharing,1.0,2.0,2.0
+MAR,Morocco,2024,approved,4,Workforce,9,11,Digital health integrated in health and related professional pre-service training (prior to deployment),1.0,1.0,1.0
+MAR,Morocco,2024,approved,4,Workforce,10,12,Digital health integrated in health and related professional in-service training (after to deployment),1.0,1.0,1.0
+MAR,Morocco,2024,approved,4,Workforce,11,13,Training of digital health workforce,1.0,1.0,1.0
+MAR,Morocco,2024,approved,4,Workforce,12,14,Maturity of public sector digital health professional careers,1.0,1.0,1.0
+MAR,Morocco,2024,approved,5,Standards and interoperability,13,15,National digital health architecture and/or health information exchange,1.0,1.0,1.0
+MAR,Morocco,2024,approved,5,Standards and interoperability,14,16,Health information standards,1.0,1.0,1.0
+MAR,Morocco,2024,approved,6,Infrastructure,15,17,Network readiness,3.0,3.0,3.0
+MAR,Morocco,2024,approved,6,Infrastructure,16,18,Planning and support for ongoing digital health infrastructure maintenance,3.0,3.0,3.0
+MAR,Morocco,2024,approved,7,Services and applications,17,19,Nationally scaled digital health systems,2.0,1.6,2.0
+MAR,Morocco,2024,approved,7,Services and applications,18,20,"Digital identity management of service providers, administrators, and facilities for digital health, including location data for GIS mapping",3.0,1.6,2.0
+MAR,Morocco,2024,approved,7,Services and applications,19,21,Digital identity management of individuals for health,1.0,1.6,2.0
+MAR,Morocco,2024,approved,7,Services and applications,27,21a,Digital identity management of individuals for health,1.0,1.6,2.0
+MAR,Morocco,2024,approved,7,Services and applications,28,21b,Digital identity management of individuals for health,5.0,1.6,2.0
+MAR,Morocco,2024,approved,7,Services and applications,29,21c,Digital identity management of individuals for health,5.0,1.6,2.0
+MAR,Morocco,2024,approved,7,Services and applications,34,22,Secure Patient Feedback Systems,1.0,1.6,2.0
+MAR,Morocco,2024,approved,7,Services and applications,35,23,Population health management contribution of digital health,1.0,1.6,2.0
+MAR,Morocco,2023,approved,1,Leadership and governance,1,1,Digital health prioritized at the national level through dedicated bodies / mechanisms for governance,2.0,2.5,3.0
+MAR,Morocco,2023,approved,1,Leadership and governance,2,2,Digital Health prioritized at the national level through planning,4.0,2.5,3.0
+MAR,Morocco,2023,approved,1,Leadership and governance,30,2a,Health is prioritized in national digital transformation and data governance policies,4.0,2.5,3.0
+MAR,Morocco,2023,approved,1,Leadership and governance,31,3,Readiness for emerging technologies adoption and governance,1.0,2.5,3.0
+MAR,Morocco,2023,approved,1,Leadership and governance,32,4,"Diversity, Equity, and human rights analysis, planning and monitoring included in national digital health strategies and plans",3.0,2.5,3.0
+MAR,Morocco,2023,approved,1,Leadership and governance,33,4a,Gender considerations accounted for in digital health strategies and digital health governance,3.0,2.5,3.0
+MAR,Morocco,2023,approved,2,Strategy and investment,3,5,National eHealth/ Digital Health Strategy or Framework,1.0,1.5,2.0
+MAR,Morocco,2023,approved,2,Strategy and investment,37,5a,National digital strategy alignment with Universal Health Coverage (UHC) Core Components,1.0,1.5,2.0
+MAR,Morocco,2023,approved,2,Strategy and investment,4,6,Public funding for digital health,2.0,1.5,2.0
+MAR,Morocco,2023,approved,2,Strategy and investment,38,6a,Private sector participation and investments in digital health,2.0,1.5,2.0
+MAR,Morocco,2023,approved,3,"Legislation, policy and compliance",5,7,Legal Framework for Data Protection (Security/ Cybersecurity),3.0,1.75,2.0
+MAR,Morocco,2023,approved,3,"Legislation, policy and compliance",6,8,"Laws or Regulations for privacy, consent, confidentiality and access to health information (Privacy)",2.0,1.75,2.0
+MAR,Morocco,2023,approved,3,"Legislation, policy and compliance",7,9,Protocol for regulating or certifying devices and/or health services- including provisions for AI and algorithms (at higher stages of maturity),1.0,1.75,2.0
+MAR,Morocco,2023,approved,3,"Legislation, policy and compliance",36,9a,Protocol for regulating and certifying AI within health services,1.0,1.75,2.0
+MAR,Morocco,2023,approved,3,"Legislation, policy and compliance",8,10,Cross-border data security and sharing,1.0,1.75,2.0
+MAR,Morocco,2023,approved,4,Workforce,9,11,Digital health integrated in health and related professional pre-service training (prior to deployment),1.0,1.0,1.0
+MAR,Morocco,2023,approved,4,Workforce,10,12,Digital health integrated in health and related professional in-service training (after to deployment),1.0,1.0,1.0
+MAR,Morocco,2023,approved,4,Workforce,11,13,Training of digital health workforce,1.0,1.0,1.0
+MAR,Morocco,2023,approved,4,Workforce,12,14,Maturity of public sector digital health professional careers,1.0,1.0,1.0
+MAR,Morocco,2023,approved,5,Standards and interoperability,13,15,National digital health architecture and/or health information exchange,2.0,1.5,2.0
+MAR,Morocco,2023,approved,5,Standards and interoperability,14,16,Health information standards,1.0,1.5,2.0
+MAR,Morocco,2023,approved,6,Infrastructure,15,17,Network readiness,3.0,3.0,3.0
+MAR,Morocco,2023,approved,6,Infrastructure,16,18,Planning and support for ongoing digital health infrastructure maintenance,3.0,3.0,3.0
+MAR,Morocco,2023,approved,7,Services and applications,17,19,Nationally scaled digital health systems,2.0,1.6,2.0
+MAR,Morocco,2023,approved,7,Services and applications,18,20,"Digital identity management of service providers, administrators, and facilities for digital health, including location data for GIS mapping",3.0,1.6,2.0
+MAR,Morocco,2023,approved,7,Services and applications,19,21,Digital identity management of individuals for health,1.0,1.6,2.0
+MAR,Morocco,2023,approved,7,Services and applications,27,21a,Digital identity management of individuals for health,1.0,1.6,2.0
+MAR,Morocco,2023,approved,7,Services and applications,28,21b,Digital identity management of individuals for health,5.0,1.6,2.0
+MAR,Morocco,2023,approved,7,Services and applications,29,21c,Digital identity management of individuals for health,5.0,1.6,2.0
+MAR,Morocco,2023,approved,7,Services and applications,34,22,Secure Patient Feedback Systems,1.0,1.6,2.0
+MAR,Morocco,2023,approved,7,Services and applications,35,23,Population health management contribution of digital health,1.0,1.6,2.0
+OMN,Oman,2023,platform_prepopulated,1,Leadership and governance,1,1,Digital health prioritized at the national level through dedicated bodies / mechanisms for governance,,4.0,4.0
+OMN,Oman,2023,platform_prepopulated,1,Leadership and governance,2,2,Digital Health prioritized at the national level through planning,,4.0,4.0
+OMN,Oman,2023,platform_prepopulated,1,Leadership and governance,30,2a,Health is prioritized in national digital transformation and data governance policies,,4.0,4.0
+OMN,Oman,2023,platform_prepopulated,1,Leadership and governance,31,3,Readiness for emerging technologies adoption and governance,,4.0,4.0
+OMN,Oman,2023,platform_prepopulated,1,Leadership and governance,32,4,"Diversity, Equity, and human rights analysis, planning and monitoring included in national digital health strategies and plans",4.0,4.0,4.0
+OMN,Oman,2023,platform_prepopulated,1,Leadership and governance,33,4a,Gender considerations accounted for in digital health strategies and digital health governance,,4.0,4.0
+OMN,Oman,2023,platform_prepopulated,2,Strategy and investment,3,5,National eHealth/ Digital Health Strategy or Framework,,,
+OMN,Oman,2023,platform_prepopulated,2,Strategy and investment,37,5a,National digital strategy alignment with Universal Health Coverage (UHC) Core Components,,,
+OMN,Oman,2023,platform_prepopulated,2,Strategy and investment,4,6,Public funding for digital health,,,
+OMN,Oman,2023,platform_prepopulated,2,Strategy and investment,38,6a,Private sector participation and investments in digital health,2.0,,
+OMN,Oman,2023,platform_prepopulated,3,"Legislation, policy and compliance",5,7,Legal Framework for Data Protection (Security/ Cybersecurity),5.0,3.33,4.0
+OMN,Oman,2023,platform_prepopulated,3,"Legislation, policy and compliance",6,8,"Laws or Regulations for privacy, consent, confidentiality and access to health information (Privacy)",2.0,3.33,4.0
+OMN,Oman,2023,platform_prepopulated,3,"Legislation, policy and compliance",7,9,Protocol for regulating or certifying devices and/or health services- including provisions for AI and algorithms (at higher stages of maturity),3.0,3.33,4.0
+OMN,Oman,2023,platform_prepopulated,3,"Legislation, policy and compliance",36,9a,Protocol for regulating and certifying AI within health services,,3.33,4.0
+OMN,Oman,2023,platform_prepopulated,3,"Legislation, policy and compliance",8,10,Cross-border data security and sharing,,3.33,4.0
+OMN,Oman,2023,platform_prepopulated,4,Workforce,9,11,Digital health integrated in health and related professional pre-service training (prior to deployment),,,
+OMN,Oman,2023,platform_prepopulated,4,Workforce,10,12,Digital health integrated in health and related professional in-service training (after to deployment),,,
+OMN,Oman,2023,platform_prepopulated,4,Workforce,11,13,Training of digital health workforce,,,
+OMN,Oman,2023,platform_prepopulated,4,Workforce,12,14,Maturity of public sector digital health professional careers,,,
+OMN,Oman,2023,platform_prepopulated,5,Standards and interoperability,13,15,National digital health architecture and/or health information exchange,,,
+OMN,Oman,2023,platform_prepopulated,5,Standards and interoperability,14,16,Health information standards,,,
+OMN,Oman,2023,platform_prepopulated,6,Infrastructure,15,17,Network readiness,3.0,3.5,4.0
+OMN,Oman,2023,platform_prepopulated,6,Infrastructure,16,18,Planning and support for ongoing digital health infrastructure maintenance,4.0,3.5,4.0
+OMN,Oman,2023,platform_prepopulated,7,Services and applications,17,19,Nationally scaled digital health systems,,,
+OMN,Oman,2023,platform_prepopulated,7,Services and applications,18,20,"Digital identity management of service providers, administrators, and facilities for digital health, including location data for GIS mapping",,,
+OMN,Oman,2023,platform_prepopulated,7,Services and applications,19,21,Digital identity management of individuals for health,,,
+OMN,Oman,2023,platform_prepopulated,7,Services and applications,27,21a,Digital identity management of individuals for health,,,
+OMN,Oman,2023,platform_prepopulated,7,Services and applications,28,21b,Digital identity management of individuals for health,,,
+OMN,Oman,2023,platform_prepopulated,7,Services and applications,29,21c,Digital identity management of individuals for health,,,
+OMN,Oman,2023,platform_prepopulated,7,Services and applications,34,22,Secure Patient Feedback Systems,,,
+OMN,Oman,2023,platform_prepopulated,7,Services and applications,35,23,Population health management contribution of digital health,,,
+PAK,Pakistan,2023,approved,1,Leadership and governance,1,1,Digital health prioritized at the national level through dedicated bodies / mechanisms for governance,1.0,1.5,2.0
+PAK,Pakistan,2023,approved,1,Leadership and governance,2,2,Digital Health prioritized at the national level through planning,3.0,1.5,2.0
+PAK,Pakistan,2023,approved,1,Leadership and governance,30,2a,Health is prioritized in national digital transformation and data governance policies,2.0,1.5,2.0
+PAK,Pakistan,2023,approved,1,Leadership and governance,31,3,Readiness for emerging technologies adoption and governance,1.0,1.5,2.0
+PAK,Pakistan,2023,approved,1,Leadership and governance,32,4,"Diversity, Equity, and human rights analysis, planning and monitoring included in national digital health strategies and plans",1.0,1.5,2.0
+PAK,Pakistan,2023,approved,1,Leadership and governance,33,4a,Gender considerations accounted for in digital health strategies and digital health governance,1.0,1.5,2.0
+PAK,Pakistan,2023,approved,2,Strategy and investment,3,5,National eHealth/ Digital Health Strategy or Framework,1.0,1.5,2.0
+PAK,Pakistan,2023,approved,2,Strategy and investment,37,5a,National digital strategy alignment with Universal Health Coverage (UHC) Core Components,1.0,1.5,2.0
+PAK,Pakistan,2023,approved,2,Strategy and investment,4,6,Public funding for digital health,2.0,1.5,2.0
+PAK,Pakistan,2023,approved,2,Strategy and investment,38,6a,Private sector participation and investments in digital health,1.0,1.5,2.0
+PAK,Pakistan,2023,approved,3,"Legislation, policy and compliance",5,7,Legal Framework for Data Protection (Security/ Cybersecurity),2.0,1.5,2.0
+PAK,Pakistan,2023,approved,3,"Legislation, policy and compliance",6,8,"Laws or Regulations for privacy, consent, confidentiality and access to health information (Privacy)",1.0,1.5,2.0
+PAK,Pakistan,2023,approved,3,"Legislation, policy and compliance",7,9,Protocol for regulating or certifying devices and/or health services- including provisions for AI and algorithms (at higher stages of maturity),1.0,1.5,2.0
+PAK,Pakistan,2023,approved,3,"Legislation, policy and compliance",36,9a,Protocol for regulating and certifying AI within health services,1.0,1.5,2.0
+PAK,Pakistan,2023,approved,3,"Legislation, policy and compliance",8,10,Cross-border data security and sharing,2.0,1.5,2.0
+PAK,Pakistan,2023,approved,4,Workforce,9,11,Digital health integrated in health and related professional pre-service training (prior to deployment),2.0,2.0,2.0
+PAK,Pakistan,2023,approved,4,Workforce,10,12,Digital health integrated in health and related professional in-service training (after to deployment),2.0,2.0,2.0
+PAK,Pakistan,2023,approved,4,Workforce,11,13,Training of digital health workforce,3.0,2.0,2.0
+PAK,Pakistan,2023,approved,4,Workforce,12,14,Maturity of public sector digital health professional careers,1.0,2.0,2.0
+PAK,Pakistan,2023,approved,5,Standards and interoperability,13,15,National digital health architecture and/or health information exchange,1.0,1.5,2.0
+PAK,Pakistan,2023,approved,5,Standards and interoperability,14,16,Health information standards,2.0,1.5,2.0
+PAK,Pakistan,2023,approved,6,Infrastructure,15,17,Network readiness,,2.0,2.0
+PAK,Pakistan,2023,approved,6,Infrastructure,16,18,Planning and support for ongoing digital health infrastructure maintenance,2.0,2.0,2.0
+PAK,Pakistan,2023,approved,7,Services and applications,17,19,Nationally scaled digital health systems,2.0,1.8,2.0
+PAK,Pakistan,2023,approved,7,Services and applications,18,20,"Digital identity management of service providers, administrators, and facilities for digital health, including location data for GIS mapping",2.0,1.8,2.0
+PAK,Pakistan,2023,approved,7,Services and applications,19,21,Digital identity management of individuals for health,1.0,1.8,2.0
+PAK,Pakistan,2023,approved,7,Services and applications,27,21a,Digital identity management of individuals for health,2.0,1.8,2.0
+PAK,Pakistan,2023,approved,7,Services and applications,28,21b,Digital identity management of individuals for health,2.0,1.8,2.0
+PAK,Pakistan,2023,approved,7,Services and applications,29,21c,Digital identity management of individuals for health,2.0,1.8,2.0
+PAK,Pakistan,2023,approved,7,Services and applications,34,22,Secure Patient Feedback Systems,2.0,1.8,2.0
+PAK,Pakistan,2023,approved,7,Services and applications,35,23,Population health management contribution of digital health,2.0,1.8,2.0
+PAK,Pakistan,Version1,approved,1,Leadership and governance,1,1,Digital health prioritized at the national level through dedicated bodies / mechanisms for governance,1.0,1.0,1.0
+PAK,Pakistan,Version1,approved,1,Leadership and governance,2,2,Digital Health prioritized at the national level through planning,1.0,1.0,1.0
+PAK,Pakistan,Version1,approved,1,Leadership and governance,30,2a,Health is prioritized in national digital transformation and data governance policies,,1.0,1.0
+PAK,Pakistan,Version1,approved,1,Leadership and governance,31,3,Readiness for emerging technologies adoption and governance,,1.0,1.0
+PAK,Pakistan,Version1,approved,1,Leadership and governance,32,4,"Diversity, Equity, and human rights analysis, planning and monitoring included in national digital health strategies and plans",,1.0,1.0
+PAK,Pakistan,Version1,approved,1,Leadership and governance,33,4a,Gender considerations accounted for in digital health strategies and digital health governance,,1.0,1.0
+PAK,Pakistan,Version1,approved,2,Strategy and investment,3,5,National eHealth/ Digital Health Strategy or Framework,1.0,1.0,1.0
+PAK,Pakistan,Version1,approved,2,Strategy and investment,37,5a,National digital strategy alignment with Universal Health Coverage (UHC) Core Components,,1.0,1.0
+PAK,Pakistan,Version1,approved,2,Strategy and investment,4,6,Public funding for digital health,1.0,1.0,1.0
+PAK,Pakistan,Version1,approved,2,Strategy and investment,38,6a,Private sector participation and investments in digital health,,1.0,1.0
+PAK,Pakistan,Version1,approved,3,"Legislation, policy and compliance",5,7,Legal Framework for Data Protection (Security/ Cybersecurity),1.0,1.0,1.0
+PAK,Pakistan,Version1,approved,3,"Legislation, policy and compliance",6,8,"Laws or Regulations for privacy, consent, confidentiality and access to health information (Privacy)",1.0,1.0,1.0
+PAK,Pakistan,Version1,approved,3,"Legislation, policy and compliance",7,9,Protocol for regulating or certifying devices and/or health services- including provisions for AI and algorithms (at higher stages of maturity),1.0,1.0,1.0
+PAK,Pakistan,Version1,approved,3,"Legislation, policy and compliance",36,9a,Protocol for regulating and certifying AI within health services,,1.0,1.0
+PAK,Pakistan,Version1,approved,3,"Legislation, policy and compliance",8,10,Cross-border data security and sharing,1.0,1.0,1.0
+PAK,Pakistan,Version1,approved,4,Workforce,9,11,Digital health integrated in health and related professional pre-service training (prior to deployment),1.0,1.0,1.0
+PAK,Pakistan,Version1,approved,4,Workforce,10,12,Digital health integrated in health and related professional in-service training (after to deployment),1.0,1.0,1.0
+PAK,Pakistan,Version1,approved,4,Workforce,11,13,Training of digital health workforce,1.0,1.0,1.0
+PAK,Pakistan,Version1,approved,4,Workforce,12,14,Maturity of public sector digital health professional careers,1.0,1.0,1.0
+PAK,Pakistan,Version1,approved,5,Standards and interoperability,13,15,National digital health architecture and/or health information exchange,3.0,2.0,2.0
+PAK,Pakistan,Version1,approved,5,Standards and interoperability,14,16,Health information standards,1.0,2.0,2.0
+PAK,Pakistan,Version1,approved,6,Infrastructure,15,17,Network readiness,2.0,2.5,3.0
+PAK,Pakistan,Version1,approved,6,Infrastructure,16,18,Planning and support for ongoing digital health infrastructure maintenance,3.0,2.5,3.0
+PAK,Pakistan,Version1,approved,7,Services and applications,17,19,Nationally scaled digital health systems,3.0,2.67,3.0
+PAK,Pakistan,Version1,approved,7,Services and applications,18,20,"Digital identity management of service providers, administrators, and facilities for digital health, including location data for GIS mapping",3.0,2.67,3.0
+PAK,Pakistan,Version1,approved,7,Services and applications,19,21,Digital identity management of individuals for health,2.0,2.67,3.0
+PAK,Pakistan,Version1,approved,7,Services and applications,27,21a,Digital identity management of individuals for health,2.0,2.67,3.0
+PAK,Pakistan,Version1,approved,7,Services and applications,28,21b,Digital identity management of individuals for health,3.0,2.67,3.0
+PAK,Pakistan,Version1,approved,7,Services and applications,29,21c,Digital identity management of individuals for health,1.0,2.67,3.0
+PAK,Pakistan,Version1,approved,7,Services and applications,34,22,Secure Patient Feedback Systems,,2.67,3.0
+PAK,Pakistan,Version1,approved,7,Services and applications,35,23,Population health management contribution of digital health,,2.67,3.0
+QAT,Qatar,2023,platform_prepopulated,1,Leadership and governance,1,1,Digital health prioritized at the national level through dedicated bodies / mechanisms for governance,,4.0,4.0
+QAT,Qatar,2023,platform_prepopulated,1,Leadership and governance,2,2,Digital Health prioritized at the national level through planning,,4.0,4.0
+QAT,Qatar,2023,platform_prepopulated,1,Leadership and governance,30,2a,Health is prioritized in national digital transformation and data governance policies,,4.0,4.0
+QAT,Qatar,2023,platform_prepopulated,1,Leadership and governance,31,3,Readiness for emerging technologies adoption and governance,,4.0,4.0
+QAT,Qatar,2023,platform_prepopulated,1,Leadership and governance,32,4,"Diversity, Equity, and human rights analysis, planning and monitoring included in national digital health strategies and plans",4.0,4.0,4.0
+QAT,Qatar,2023,platform_prepopulated,1,Leadership and governance,33,4a,Gender considerations accounted for in digital health strategies and digital health governance,,4.0,4.0
+QAT,Qatar,2023,platform_prepopulated,2,Strategy and investment,3,5,National eHealth/ Digital Health Strategy or Framework,,,
+QAT,Qatar,2023,platform_prepopulated,2,Strategy and investment,37,5a,National digital strategy alignment with Universal Health Coverage (UHC) Core Components,,,
+QAT,Qatar,2023,platform_prepopulated,2,Strategy and investment,4,6,Public funding for digital health,,,
+QAT,Qatar,2023,platform_prepopulated,2,Strategy and investment,38,6a,Private sector participation and investments in digital health,2.0,,
+QAT,Qatar,2023,platform_prepopulated,3,"Legislation, policy and compliance",5,7,Legal Framework for Data Protection (Security/ Cybersecurity),5.0,4.0,4.0
+QAT,Qatar,2023,platform_prepopulated,3,"Legislation, policy and compliance",6,8,"Laws or Regulations for privacy, consent, confidentiality and access to health information (Privacy)",3.0,4.0,4.0
+QAT,Qatar,2023,platform_prepopulated,3,"Legislation, policy and compliance",7,9,Protocol for regulating or certifying devices and/or health services- including provisions for AI and algorithms (at higher stages of maturity),4.0,4.0,4.0
+QAT,Qatar,2023,platform_prepopulated,3,"Legislation, policy and compliance",36,9a,Protocol for regulating and certifying AI within health services,,4.0,4.0
+QAT,Qatar,2023,platform_prepopulated,3,"Legislation, policy and compliance",8,10,Cross-border data security and sharing,,4.0,4.0
+QAT,Qatar,2023,platform_prepopulated,4,Workforce,9,11,Digital health integrated in health and related professional pre-service training (prior to deployment),,,
+QAT,Qatar,2023,platform_prepopulated,4,Workforce,10,12,Digital health integrated in health and related professional in-service training (after to deployment),,,
+QAT,Qatar,2023,platform_prepopulated,4,Workforce,11,13,Training of digital health workforce,,,
+QAT,Qatar,2023,platform_prepopulated,4,Workforce,12,14,Maturity of public sector digital health professional careers,,,
+QAT,Qatar,2023,platform_prepopulated,5,Standards and interoperability,13,15,National digital health architecture and/or health information exchange,,,
+QAT,Qatar,2023,platform_prepopulated,5,Standards and interoperability,14,16,Health information standards,,,
+QAT,Qatar,2023,platform_prepopulated,6,Infrastructure,15,17,Network readiness,3.0,4.0,4.0
+QAT,Qatar,2023,platform_prepopulated,6,Infrastructure,16,18,Planning and support for ongoing digital health infrastructure maintenance,5.0,4.0,4.0
+QAT,Qatar,2023,platform_prepopulated,7,Services and applications,17,19,Nationally scaled digital health systems,,,
+QAT,Qatar,2023,platform_prepopulated,7,Services and applications,18,20,"Digital identity management of service providers, administrators, and facilities for digital health, including location data for GIS mapping",,,
+QAT,Qatar,2023,platform_prepopulated,7,Services and applications,19,21,Digital identity management of individuals for health,,,
+QAT,Qatar,2023,platform_prepopulated,7,Services and applications,27,21a,Digital identity management of individuals for health,,,
+QAT,Qatar,2023,platform_prepopulated,7,Services and applications,28,21b,Digital identity management of individuals for health,,,
+QAT,Qatar,2023,platform_prepopulated,7,Services and applications,29,21c,Digital identity management of individuals for health,,,
+QAT,Qatar,2023,platform_prepopulated,7,Services and applications,34,22,Secure Patient Feedback Systems,,,
+QAT,Qatar,2023,platform_prepopulated,7,Services and applications,35,23,Population health management contribution of digital health,,,
+SAU,Saudi Arabia,2024,approved,1,Leadership and governance,1,1,Digital health prioritized at the national level through dedicated bodies / mechanisms for governance,5.0,5.0,5.0
+SAU,Saudi Arabia,2024,approved,1,Leadership and governance,2,2,Digital Health prioritized at the national level through planning,5.0,5.0,5.0
+SAU,Saudi Arabia,2024,approved,1,Leadership and governance,30,2a,Health is prioritized in national digital transformation and data governance policies,5.0,5.0,5.0
+SAU,Saudi Arabia,2024,approved,1,Leadership and governance,31,3,Readiness for emerging technologies adoption and governance,5.0,5.0,5.0
+SAU,Saudi Arabia,2024,approved,1,Leadership and governance,32,4,"Diversity, Equity, and human rights analysis, planning and monitoring included in national digital health strategies and plans",5.0,5.0,5.0
+SAU,Saudi Arabia,2024,approved,1,Leadership and governance,33,4a,Gender considerations accounted for in digital health strategies and digital health governance,5.0,5.0,5.0
+SAU,Saudi Arabia,2024,approved,2,Strategy and investment,3,5,National eHealth/ Digital Health Strategy or Framework,5.0,5.0,5.0
+SAU,Saudi Arabia,2024,approved,2,Strategy and investment,37,5a,National digital strategy alignment with Universal Health Coverage (UHC) Core Components,5.0,5.0,5.0
+SAU,Saudi Arabia,2024,approved,2,Strategy and investment,4,6,Public funding for digital health,5.0,5.0,5.0
+SAU,Saudi Arabia,2024,approved,2,Strategy and investment,38,6a,Private sector participation and investments in digital health,5.0,5.0,5.0
+SAU,Saudi Arabia,2024,approved,3,"Legislation, policy and compliance",5,7,Legal Framework for Data Protection (Security/ Cybersecurity),5.0,5.0,5.0
+SAU,Saudi Arabia,2024,approved,3,"Legislation, policy and compliance",6,8,"Laws or Regulations for privacy, consent, confidentiality and access to health information (Privacy)",5.0,5.0,5.0
+SAU,Saudi Arabia,2024,approved,3,"Legislation, policy and compliance",7,9,Protocol for regulating or certifying devices and/or health services- including provisions for AI and algorithms (at higher stages of maturity),5.0,5.0,5.0
+SAU,Saudi Arabia,2024,approved,3,"Legislation, policy and compliance",36,9a,Protocol for regulating and certifying AI within health services,5.0,5.0,5.0
+SAU,Saudi Arabia,2024,approved,3,"Legislation, policy and compliance",8,10,Cross-border data security and sharing,5.0,5.0,5.0
+SAU,Saudi Arabia,2024,approved,4,Workforce,9,11,Digital health integrated in health and related professional pre-service training (prior to deployment),5.0,5.0,5.0
+SAU,Saudi Arabia,2024,approved,4,Workforce,10,12,Digital health integrated in health and related professional in-service training (after to deployment),5.0,5.0,5.0
+SAU,Saudi Arabia,2024,approved,4,Workforce,11,13,Training of digital health workforce,5.0,5.0,5.0
+SAU,Saudi Arabia,2024,approved,4,Workforce,12,14,Maturity of public sector digital health professional careers,5.0,5.0,5.0
+SAU,Saudi Arabia,2024,approved,5,Standards and interoperability,13,15,National digital health architecture and/or health information exchange,5.0,5.0,5.0
+SAU,Saudi Arabia,2024,approved,5,Standards and interoperability,14,16,Health information standards,5.0,5.0,5.0
+SAU,Saudi Arabia,2024,approved,6,Infrastructure,15,17,Network readiness,4.0,4.5,5.0
+SAU,Saudi Arabia,2024,approved,6,Infrastructure,16,18,Planning and support for ongoing digital health infrastructure maintenance,5.0,4.5,5.0
+SAU,Saudi Arabia,2024,approved,7,Services and applications,17,19,Nationally scaled digital health systems,5.0,4.8,5.0
+SAU,Saudi Arabia,2024,approved,7,Services and applications,18,20,"Digital identity management of service providers, administrators, and facilities for digital health, including location data for GIS mapping",4.0,4.8,5.0
+SAU,Saudi Arabia,2024,approved,7,Services and applications,19,21,Digital identity management of individuals for health,5.0,4.8,5.0
+SAU,Saudi Arabia,2024,approved,7,Services and applications,27,21a,Digital identity management of individuals for health,5.0,4.8,5.0
+SAU,Saudi Arabia,2024,approved,7,Services and applications,28,21b,Digital identity management of individuals for health,5.0,4.8,5.0
+SAU,Saudi Arabia,2024,approved,7,Services and applications,29,21c,Digital identity management of individuals for health,5.0,4.8,5.0
+SAU,Saudi Arabia,2024,approved,7,Services and applications,34,22,Secure Patient Feedback Systems,5.0,4.8,5.0
+SAU,Saudi Arabia,2024,approved,7,Services and applications,35,23,Population health management contribution of digital health,5.0,4.8,5.0
+SAU,Saudi Arabia,2023,approved,1,Leadership and governance,1,1,Digital health prioritized at the national level through dedicated bodies / mechanisms for governance,5.0,5.0,5.0
+SAU,Saudi Arabia,2023,approved,1,Leadership and governance,2,2,Digital Health prioritized at the national level through planning,5.0,5.0,5.0
+SAU,Saudi Arabia,2023,approved,1,Leadership and governance,30,2a,Health is prioritized in national digital transformation and data governance policies,5.0,5.0,5.0
+SAU,Saudi Arabia,2023,approved,1,Leadership and governance,31,3,Readiness for emerging technologies adoption and governance,5.0,5.0,5.0
+SAU,Saudi Arabia,2023,approved,1,Leadership and governance,32,4,"Diversity, Equity, and human rights analysis, planning and monitoring included in national digital health strategies and plans",5.0,5.0,5.0
+SAU,Saudi Arabia,2023,approved,1,Leadership and governance,33,4a,Gender considerations accounted for in digital health strategies and digital health governance,5.0,5.0,5.0
+SAU,Saudi Arabia,2023,approved,2,Strategy and investment,3,5,National eHealth/ Digital Health Strategy or Framework,5.0,5.0,5.0
+SAU,Saudi Arabia,2023,approved,2,Strategy and investment,37,5a,National digital strategy alignment with Universal Health Coverage (UHC) Core Components,5.0,5.0,5.0
+SAU,Saudi Arabia,2023,approved,2,Strategy and investment,4,6,Public funding for digital health,5.0,5.0,5.0
+SAU,Saudi Arabia,2023,approved,2,Strategy and investment,38,6a,Private sector participation and investments in digital health,5.0,5.0,5.0
+SAU,Saudi Arabia,2023,approved,3,"Legislation, policy and compliance",5,7,Legal Framework for Data Protection (Security/ Cybersecurity),5.0,5.0,5.0
+SAU,Saudi Arabia,2023,approved,3,"Legislation, policy and compliance",6,8,"Laws or Regulations for privacy, consent, confidentiality and access to health information (Privacy)",5.0,5.0,5.0
+SAU,Saudi Arabia,2023,approved,3,"Legislation, policy and compliance",7,9,Protocol for regulating or certifying devices and/or health services- including provisions for AI and algorithms (at higher stages of maturity),5.0,5.0,5.0
+SAU,Saudi Arabia,2023,approved,3,"Legislation, policy and compliance",36,9a,Protocol for regulating and certifying AI within health services,5.0,5.0,5.0
+SAU,Saudi Arabia,2023,approved,3,"Legislation, policy and compliance",8,10,Cross-border data security and sharing,5.0,5.0,5.0
+SAU,Saudi Arabia,2023,approved,4,Workforce,9,11,Digital health integrated in health and related professional pre-service training (prior to deployment),5.0,5.0,5.0
+SAU,Saudi Arabia,2023,approved,4,Workforce,10,12,Digital health integrated in health and related professional in-service training (after to deployment),5.0,5.0,5.0
+SAU,Saudi Arabia,2023,approved,4,Workforce,11,13,Training of digital health workforce,5.0,5.0,5.0
+SAU,Saudi Arabia,2023,approved,4,Workforce,12,14,Maturity of public sector digital health professional careers,5.0,5.0,5.0
+SAU,Saudi Arabia,2023,approved,5,Standards and interoperability,13,15,National digital health architecture and/or health information exchange,5.0,5.0,5.0
+SAU,Saudi Arabia,2023,approved,5,Standards and interoperability,14,16,Health information standards,5.0,5.0,5.0
+SAU,Saudi Arabia,2023,approved,6,Infrastructure,15,17,Network readiness,4.0,4.5,5.0
+SAU,Saudi Arabia,2023,approved,6,Infrastructure,16,18,Planning and support for ongoing digital health infrastructure maintenance,5.0,4.5,5.0
+SAU,Saudi Arabia,2023,approved,7,Services and applications,17,19,Nationally scaled digital health systems,5.0,4.8,5.0
+SAU,Saudi Arabia,2023,approved,7,Services and applications,18,20,"Digital identity management of service providers, administrators, and facilities for digital health, including location data for GIS mapping",4.0,4.8,5.0
+SAU,Saudi Arabia,2023,approved,7,Services and applications,19,21,Digital identity management of individuals for health,5.0,4.8,5.0
+SAU,Saudi Arabia,2023,approved,7,Services and applications,27,21a,Digital identity management of individuals for health,5.0,4.8,5.0
+SAU,Saudi Arabia,2023,approved,7,Services and applications,28,21b,Digital identity management of individuals for health,5.0,4.8,5.0
+SAU,Saudi Arabia,2023,approved,7,Services and applications,29,21c,Digital identity management of individuals for health,5.0,4.8,5.0
+SAU,Saudi Arabia,2023,approved,7,Services and applications,34,22,Secure Patient Feedback Systems,5.0,4.8,5.0
+SAU,Saudi Arabia,2023,approved,7,Services and applications,35,23,Population health management contribution of digital health,5.0,4.8,5.0
+SOM,Somalia,2024,approved,1,Leadership and governance,1,1,Digital health prioritized at the national level through dedicated bodies / mechanisms for governance,2.0,2.25,3.0
+SOM,Somalia,2024,approved,1,Leadership and governance,2,2,Digital Health prioritized at the national level through planning,1.0,2.25,3.0
+SOM,Somalia,2024,approved,1,Leadership and governance,30,2a,Health is prioritized in national digital transformation and data governance policies,,2.25,3.0
+SOM,Somalia,2024,approved,1,Leadership and governance,31,3,Readiness for emerging technologies adoption and governance,1.0,2.25,3.0
+SOM,Somalia,2024,approved,1,Leadership and governance,32,4,"Diversity, Equity, and human rights analysis, planning and monitoring included in national digital health strategies and plans",5.0,2.25,3.0
+SOM,Somalia,2024,approved,1,Leadership and governance,33,4a,Gender considerations accounted for in digital health strategies and digital health governance,,2.25,3.0
+SOM,Somalia,2024,approved,2,Strategy and investment,3,5,National eHealth/ Digital Health Strategy or Framework,1.0,1.0,1.0
+SOM,Somalia,2024,approved,2,Strategy and investment,37,5a,National digital strategy alignment with Universal Health Coverage (UHC) Core Components,1.0,1.0,1.0
+SOM,Somalia,2024,approved,2,Strategy and investment,4,6,Public funding for digital health,1.0,1.0,1.0
+SOM,Somalia,2024,approved,2,Strategy and investment,38,6a,Private sector participation and investments in digital health,5.0,1.0,1.0
+SOM,Somalia,2024,approved,3,"Legislation, policy and compliance",5,7,Legal Framework for Data Protection (Security/ Cybersecurity),1.0,1.0,1.0
+SOM,Somalia,2024,approved,3,"Legislation, policy and compliance",6,8,"Laws or Regulations for privacy, consent, confidentiality and access to health information (Privacy)",1.0,1.0,1.0
+SOM,Somalia,2024,approved,3,"Legislation, policy and compliance",7,9,Protocol for regulating or certifying devices and/or health services- including provisions for AI and algorithms (at higher stages of maturity),1.0,1.0,1.0
+SOM,Somalia,2024,approved,3,"Legislation, policy and compliance",36,9a,Protocol for regulating and certifying AI within health services,1.0,1.0,1.0
+SOM,Somalia,2024,approved,3,"Legislation, policy and compliance",8,10,Cross-border data security and sharing,1.0,1.0,1.0
+SOM,Somalia,2024,approved,4,Workforce,9,11,Digital health integrated in health and related professional pre-service training (prior to deployment),1.0,1.25,2.0
+SOM,Somalia,2024,approved,4,Workforce,10,12,Digital health integrated in health and related professional in-service training (after to deployment),1.0,1.25,2.0
+SOM,Somalia,2024,approved,4,Workforce,11,13,Training of digital health workforce,2.0,1.25,2.0
+SOM,Somalia,2024,approved,4,Workforce,12,14,Maturity of public sector digital health professional careers,1.0,1.25,2.0
+SOM,Somalia,2024,approved,5,Standards and interoperability,13,15,National digital health architecture and/or health information exchange,1.0,1.0,1.0
+SOM,Somalia,2024,approved,5,Standards and interoperability,14,16,Health information standards,1.0,1.0,1.0
+SOM,Somalia,2024,approved,6,Infrastructure,15,17,Network readiness,1.0,1.0,1.0
+SOM,Somalia,2024,approved,6,Infrastructure,16,18,Planning and support for ongoing digital health infrastructure maintenance,1.0,1.0,1.0
+SOM,Somalia,2024,approved,7,Services and applications,17,19,Nationally scaled digital health systems,1.0,2.4,3.0
+SOM,Somalia,2024,approved,7,Services and applications,18,20,"Digital identity management of service providers, administrators, and facilities for digital health, including location data for GIS mapping",3.0,2.4,3.0
+SOM,Somalia,2024,approved,7,Services and applications,19,21,Digital identity management of individuals for health,2.0,2.4,3.0
+SOM,Somalia,2024,approved,7,Services and applications,27,21a,Digital identity management of individuals for health,2.0,2.4,3.0
+SOM,Somalia,2024,approved,7,Services and applications,28,21b,Digital identity management of individuals for health,2.0,2.4,3.0
+SOM,Somalia,2024,approved,7,Services and applications,29,21c,Digital identity management of individuals for health,2.0,2.4,3.0
+SOM,Somalia,2024,approved,7,Services and applications,34,22,Secure Patient Feedback Systems,1.0,2.4,3.0
+SOM,Somalia,2024,approved,7,Services and applications,35,23,Population health management contribution of digital health,5.0,2.4,3.0
+SDN,Sudan,2023,platform_prepopulated,1,Leadership and governance,1,1,Digital health prioritized at the national level through dedicated bodies / mechanisms for governance,,,
+SDN,Sudan,2023,platform_prepopulated,1,Leadership and governance,2,2,Digital Health prioritized at the national level through planning,,,
+SDN,Sudan,2023,platform_prepopulated,1,Leadership and governance,30,2a,Health is prioritized in national digital transformation and data governance policies,,,
+SDN,Sudan,2023,platform_prepopulated,1,Leadership and governance,31,3,Readiness for emerging technologies adoption and governance,,,
+SDN,Sudan,2023,platform_prepopulated,1,Leadership and governance,32,4,"Diversity, Equity, and human rights analysis, planning and monitoring included in national digital health strategies and plans",,,
+SDN,Sudan,2023,platform_prepopulated,1,Leadership and governance,33,4a,Gender considerations accounted for in digital health strategies and digital health governance,,,
+SDN,Sudan,2023,platform_prepopulated,2,Strategy and investment,3,5,National eHealth/ Digital Health Strategy or Framework,,,
+SDN,Sudan,2023,platform_prepopulated,2,Strategy and investment,37,5a,National digital strategy alignment with Universal Health Coverage (UHC) Core Components,,,
+SDN,Sudan,2023,platform_prepopulated,2,Strategy and investment,4,6,Public funding for digital health,,,
+SDN,Sudan,2023,platform_prepopulated,2,Strategy and investment,38,6a,Private sector participation and investments in digital health,,,
+SDN,Sudan,2023,platform_prepopulated,3,"Legislation, policy and compliance",5,7,Legal Framework for Data Protection (Security/ Cybersecurity),2.0,2.0,2.0
+SDN,Sudan,2023,platform_prepopulated,3,"Legislation, policy and compliance",6,8,"Laws or Regulations for privacy, consent, confidentiality and access to health information (Privacy)",,2.0,2.0
+SDN,Sudan,2023,platform_prepopulated,3,"Legislation, policy and compliance",7,9,Protocol for regulating or certifying devices and/or health services- including provisions for AI and algorithms (at higher stages of maturity),,2.0,2.0
+SDN,Sudan,2023,platform_prepopulated,3,"Legislation, policy and compliance",36,9a,Protocol for regulating and certifying AI within health services,,2.0,2.0
+SDN,Sudan,2023,platform_prepopulated,3,"Legislation, policy and compliance",8,10,Cross-border data security and sharing,,2.0,2.0
+SDN,Sudan,2023,platform_prepopulated,4,Workforce,9,11,Digital health integrated in health and related professional pre-service training (prior to deployment),,,
+SDN,Sudan,2023,platform_prepopulated,4,Workforce,10,12,Digital health integrated in health and related professional in-service training (after to deployment),,,
+SDN,Sudan,2023,platform_prepopulated,4,Workforce,11,13,Training of digital health workforce,,,
+SDN,Sudan,2023,platform_prepopulated,4,Workforce,12,14,Maturity of public sector digital health professional careers,,,
+SDN,Sudan,2023,platform_prepopulated,5,Standards and interoperability,13,15,National digital health architecture and/or health information exchange,,,
+SDN,Sudan,2023,platform_prepopulated,5,Standards and interoperability,14,16,Health information standards,,,
+SDN,Sudan,2023,platform_prepopulated,6,Infrastructure,15,17,Network readiness,,3.0,3.0
+SDN,Sudan,2023,platform_prepopulated,6,Infrastructure,16,18,Planning and support for ongoing digital health infrastructure maintenance,3.0,3.0,3.0
+SDN,Sudan,2023,platform_prepopulated,7,Services and applications,17,19,Nationally scaled digital health systems,,,
+SDN,Sudan,2023,platform_prepopulated,7,Services and applications,18,20,"Digital identity management of service providers, administrators, and facilities for digital health, including location data for GIS mapping",,,
+SDN,Sudan,2023,platform_prepopulated,7,Services and applications,19,21,Digital identity management of individuals for health,,,
+SDN,Sudan,2023,platform_prepopulated,7,Services and applications,27,21a,Digital identity management of individuals for health,,,
+SDN,Sudan,2023,platform_prepopulated,7,Services and applications,28,21b,Digital identity management of individuals for health,,,
+SDN,Sudan,2023,platform_prepopulated,7,Services and applications,29,21c,Digital identity management of individuals for health,,,
+SDN,Sudan,2023,platform_prepopulated,7,Services and applications,34,22,Secure Patient Feedback Systems,,,
+SDN,Sudan,2023,platform_prepopulated,7,Services and applications,35,23,Population health management contribution of digital health,,,
+TUN,Tunisia,2023,platform_prepopulated,1,Leadership and governance,1,1,Digital health prioritized at the national level through dedicated bodies / mechanisms for governance,,3.0,3.0
+TUN,Tunisia,2023,platform_prepopulated,1,Leadership and governance,2,2,Digital Health prioritized at the national level through planning,,3.0,3.0
+TUN,Tunisia,2023,platform_prepopulated,1,Leadership and governance,30,2a,Health is prioritized in national digital transformation and data governance policies,,3.0,3.0
+TUN,Tunisia,2023,platform_prepopulated,1,Leadership and governance,31,3,Readiness for emerging technologies adoption and governance,,3.0,3.0
+TUN,Tunisia,2023,platform_prepopulated,1,Leadership and governance,32,4,"Diversity, Equity, and human rights analysis, planning and monitoring included in national digital health strategies and plans",3.0,3.0,3.0
+TUN,Tunisia,2023,platform_prepopulated,1,Leadership and governance,33,4a,Gender considerations accounted for in digital health strategies and digital health governance,,3.0,3.0
+TUN,Tunisia,2023,platform_prepopulated,2,Strategy and investment,3,5,National eHealth/ Digital Health Strategy or Framework,,,
+TUN,Tunisia,2023,platform_prepopulated,2,Strategy and investment,37,5a,National digital strategy alignment with Universal Health Coverage (UHC) Core Components,,,
+TUN,Tunisia,2023,platform_prepopulated,2,Strategy and investment,4,6,Public funding for digital health,,,
+TUN,Tunisia,2023,platform_prepopulated,2,Strategy and investment,38,6a,Private sector participation and investments in digital health,2.0,,
+TUN,Tunisia,2023,platform_prepopulated,3,"Legislation, policy and compliance",5,7,Legal Framework for Data Protection (Security/ Cybersecurity),5.0,4.0,4.0
+TUN,Tunisia,2023,platform_prepopulated,3,"Legislation, policy and compliance",6,8,"Laws or Regulations for privacy, consent, confidentiality and access to health information (Privacy)",4.0,4.0,4.0
+TUN,Tunisia,2023,platform_prepopulated,3,"Legislation, policy and compliance",7,9,Protocol for regulating or certifying devices and/or health services- including provisions for AI and algorithms (at higher stages of maturity),3.0,4.0,4.0
+TUN,Tunisia,2023,platform_prepopulated,3,"Legislation, policy and compliance",36,9a,Protocol for regulating and certifying AI within health services,,4.0,4.0
+TUN,Tunisia,2023,platform_prepopulated,3,"Legislation, policy and compliance",8,10,Cross-border data security and sharing,,4.0,4.0
+TUN,Tunisia,2023,platform_prepopulated,4,Workforce,9,11,Digital health integrated in health and related professional pre-service training (prior to deployment),,,
+TUN,Tunisia,2023,platform_prepopulated,4,Workforce,10,12,Digital health integrated in health and related professional in-service training (after to deployment),,,
+TUN,Tunisia,2023,platform_prepopulated,4,Workforce,11,13,Training of digital health workforce,,,
+TUN,Tunisia,2023,platform_prepopulated,4,Workforce,12,14,Maturity of public sector digital health professional careers,,,
+TUN,Tunisia,2023,platform_prepopulated,5,Standards and interoperability,13,15,National digital health architecture and/or health information exchange,,,
+TUN,Tunisia,2023,platform_prepopulated,5,Standards and interoperability,14,16,Health information standards,,,
+TUN,Tunisia,2023,platform_prepopulated,6,Infrastructure,15,17,Network readiness,3.0,3.5,4.0
+TUN,Tunisia,2023,platform_prepopulated,6,Infrastructure,16,18,Planning and support for ongoing digital health infrastructure maintenance,4.0,3.5,4.0
+TUN,Tunisia,2023,platform_prepopulated,7,Services and applications,17,19,Nationally scaled digital health systems,,,
+TUN,Tunisia,2023,platform_prepopulated,7,Services and applications,18,20,"Digital identity management of service providers, administrators, and facilities for digital health, including location data for GIS mapping",,,
+TUN,Tunisia,2023,platform_prepopulated,7,Services and applications,19,21,Digital identity management of individuals for health,,,
+TUN,Tunisia,2023,platform_prepopulated,7,Services and applications,27,21a,Digital identity management of individuals for health,,,
+TUN,Tunisia,2023,platform_prepopulated,7,Services and applications,28,21b,Digital identity management of individuals for health,,,
+TUN,Tunisia,2023,platform_prepopulated,7,Services and applications,29,21c,Digital identity management of individuals for health,,,
+TUN,Tunisia,2023,platform_prepopulated,7,Services and applications,34,22,Secure Patient Feedback Systems,,,
+TUN,Tunisia,2023,platform_prepopulated,7,Services and applications,35,23,Population health management contribution of digital health,,,
+ARE,United Arab Emirates,2023,approved,1,Leadership and governance,1,1,Digital health prioritized at the national level through dedicated bodies / mechanisms for governance,5.0,4.5,5.0
+ARE,United Arab Emirates,2023,approved,1,Leadership and governance,2,2,Digital Health prioritized at the national level through planning,5.0,4.5,5.0
+ARE,United Arab Emirates,2023,approved,1,Leadership and governance,30,2a,Health is prioritized in national digital transformation and data governance policies,4.0,4.5,5.0
+ARE,United Arab Emirates,2023,approved,1,Leadership and governance,31,3,Readiness for emerging technologies adoption and governance,4.0,4.5,5.0
+ARE,United Arab Emirates,2023,approved,1,Leadership and governance,32,4,"Diversity, Equity, and human rights analysis, planning and monitoring included in national digital health strategies and plans",4.0,4.5,5.0
+ARE,United Arab Emirates,2023,approved,1,Leadership and governance,33,4a,Gender considerations accounted for in digital health strategies and digital health governance,4.0,4.5,5.0
+ARE,United Arab Emirates,2023,approved,2,Strategy and investment,3,5,National eHealth/ Digital Health Strategy or Framework,5.0,5.0,5.0
+ARE,United Arab Emirates,2023,approved,2,Strategy and investment,37,5a,National digital strategy alignment with Universal Health Coverage (UHC) Core Components,4.0,5.0,5.0
+ARE,United Arab Emirates,2023,approved,2,Strategy and investment,4,6,Public funding for digital health,5.0,5.0,5.0
+ARE,United Arab Emirates,2023,approved,2,Strategy and investment,38,6a,Private sector participation and investments in digital health,4.0,5.0,5.0
+ARE,United Arab Emirates,2023,approved,3,"Legislation, policy and compliance",5,7,Legal Framework for Data Protection (Security/ Cybersecurity),4.0,4.75,5.0
+ARE,United Arab Emirates,2023,approved,3,"Legislation, policy and compliance",6,8,"Laws or Regulations for privacy, consent, confidentiality and access to health information (Privacy)",5.0,4.75,5.0
+ARE,United Arab Emirates,2023,approved,3,"Legislation, policy and compliance",7,9,Protocol for regulating or certifying devices and/or health services- including provisions for AI and algorithms (at higher stages of maturity),5.0,4.75,5.0
+ARE,United Arab Emirates,2023,approved,3,"Legislation, policy and compliance",36,9a,Protocol for regulating and certifying AI within health services,3.0,4.75,5.0
+ARE,United Arab Emirates,2023,approved,3,"Legislation, policy and compliance",8,10,Cross-border data security and sharing,5.0,4.75,5.0
+ARE,United Arab Emirates,2023,approved,4,Workforce,9,11,Digital health integrated in health and related professional pre-service training (prior to deployment),3.0,3.75,4.0
+ARE,United Arab Emirates,2023,approved,4,Workforce,10,12,Digital health integrated in health and related professional in-service training (after to deployment),4.0,3.75,4.0
+ARE,United Arab Emirates,2023,approved,4,Workforce,11,13,Training of digital health workforce,4.0,3.75,4.0
+ARE,United Arab Emirates,2023,approved,4,Workforce,12,14,Maturity of public sector digital health professional careers,4.0,3.75,4.0
+ARE,United Arab Emirates,2023,approved,5,Standards and interoperability,13,15,National digital health architecture and/or health information exchange,5.0,5.0,5.0
+ARE,United Arab Emirates,2023,approved,5,Standards and interoperability,14,16,Health information standards,5.0,5.0,5.0
+ARE,United Arab Emirates,2023,approved,6,Infrastructure,15,17,Network readiness,4.0,4.5,5.0
+ARE,United Arab Emirates,2023,approved,6,Infrastructure,16,18,Planning and support for ongoing digital health infrastructure maintenance,5.0,4.5,5.0
+ARE,United Arab Emirates,2023,approved,7,Services and applications,17,19,Nationally scaled digital health systems,5.0,4.0,4.0
+ARE,United Arab Emirates,2023,approved,7,Services and applications,18,20,"Digital identity management of service providers, administrators, and facilities for digital health, including location data for GIS mapping",4.0,4.0,4.0
+ARE,United Arab Emirates,2023,approved,7,Services and applications,19,21,Digital identity management of individuals for health,5.0,4.0,4.0
+ARE,United Arab Emirates,2023,approved,7,Services and applications,27,21a,Digital identity management of individuals for health,4.0,4.0,4.0
+ARE,United Arab Emirates,2023,approved,7,Services and applications,28,21b,Digital identity management of individuals for health,5.0,4.0,4.0
+ARE,United Arab Emirates,2023,approved,7,Services and applications,29,21c,Digital identity management of individuals for health,5.0,4.0,4.0
+ARE,United Arab Emirates,2023,approved,7,Services and applications,34,22,Secure Patient Feedback Systems,2.0,4.0,4.0
+ARE,United Arab Emirates,2023,approved,7,Services and applications,35,23,Population health management contribution of digital health,4.0,4.0,4.0
+YEM,Yemen,2024,submitted_pending,1,Leadership and governance,1,1,Digital health prioritized at the national level through dedicated bodies / mechanisms for governance,2.0,1.5,2.0
+YEM,Yemen,2024,submitted_pending,1,Leadership and governance,2,2,Digital Health prioritized at the national level through planning,1.0,1.5,2.0
+YEM,Yemen,2024,submitted_pending,1,Leadership and governance,30,2a,Health is prioritized in national digital transformation and data governance policies,2.0,1.5,2.0
+YEM,Yemen,2024,submitted_pending,1,Leadership and governance,31,3,Readiness for emerging technologies adoption and governance,1.0,1.5,2.0
+YEM,Yemen,2024,submitted_pending,1,Leadership and governance,32,4,"Diversity, Equity, and human rights analysis, planning and monitoring included in national digital health strategies and plans",2.0,1.5,2.0
+YEM,Yemen,2024,submitted_pending,1,Leadership and governance,33,4a,Gender considerations accounted for in digital health strategies and digital health governance,1.0,1.5,2.0
+YEM,Yemen,2024,submitted_pending,2,Strategy and investment,3,5,National eHealth/ Digital Health Strategy or Framework,1.0,1.5,2.0
+YEM,Yemen,2024,submitted_pending,2,Strategy and investment,37,5a,National digital strategy alignment with Universal Health Coverage (UHC) Core Components,1.0,1.5,2.0
+YEM,Yemen,2024,submitted_pending,2,Strategy and investment,4,6,Public funding for digital health,2.0,1.5,2.0
+YEM,Yemen,2024,submitted_pending,2,Strategy and investment,38,6a,Private sector participation and investments in digital health,1.0,1.5,2.0
+YEM,Yemen,2024,submitted_pending,3,"Legislation, policy and compliance",5,7,Legal Framework for Data Protection (Security/ Cybersecurity),1.0,1.33,2.0
+YEM,Yemen,2024,submitted_pending,3,"Legislation, policy and compliance",6,8,"Laws or Regulations for privacy, consent, confidentiality and access to health information (Privacy)",,1.33,2.0
+YEM,Yemen,2024,submitted_pending,3,"Legislation, policy and compliance",7,9,Protocol for regulating or certifying devices and/or health services- including provisions for AI and algorithms (at higher stages of maturity),2.0,1.33,2.0
+YEM,Yemen,2024,submitted_pending,3,"Legislation, policy and compliance",36,9a,Protocol for regulating and certifying AI within health services,1.0,1.33,2.0
+YEM,Yemen,2024,submitted_pending,3,"Legislation, policy and compliance",8,10,Cross-border data security and sharing,1.0,1.33,2.0
+YEM,Yemen,2024,submitted_pending,4,Workforce,9,11,Digital health integrated in health and related professional pre-service training (prior to deployment),2.0,1.25,2.0
+YEM,Yemen,2024,submitted_pending,4,Workforce,10,12,Digital health integrated in health and related professional in-service training (after to deployment),1.0,1.25,2.0
+YEM,Yemen,2024,submitted_pending,4,Workforce,11,13,Training of digital health workforce,1.0,1.25,2.0
+YEM,Yemen,2024,submitted_pending,4,Workforce,12,14,Maturity of public sector digital health professional careers,1.0,1.25,2.0
+YEM,Yemen,2024,submitted_pending,5,Standards and interoperability,13,15,National digital health architecture and/or health information exchange,2.0,1.5,2.0
+YEM,Yemen,2024,submitted_pending,5,Standards and interoperability,14,16,Health information standards,1.0,1.5,2.0
+YEM,Yemen,2024,submitted_pending,6,Infrastructure,15,17,Network readiness,3.0,3.0,3.0
+YEM,Yemen,2024,submitted_pending,6,Infrastructure,16,18,Planning and support for ongoing digital health infrastructure maintenance,3.0,3.0,3.0
+YEM,Yemen,2024,submitted_pending,7,Services and applications,17,19,Nationally scaled digital health systems,1.0,2.4,3.0
+YEM,Yemen,2024,submitted_pending,7,Services and applications,18,20,"Digital identity management of service providers, administrators, and facilities for digital health, including location data for GIS mapping",3.0,2.4,3.0
+YEM,Yemen,2024,submitted_pending,7,Services and applications,19,21,Digital identity management of individuals for health,2.0,2.4,3.0
+YEM,Yemen,2024,submitted_pending,7,Services and applications,27,21a,Digital identity management of individuals for health,2.0,2.4,3.0
+YEM,Yemen,2024,submitted_pending,7,Services and applications,28,21b,Digital identity management of individuals for health,2.0,2.4,3.0
+YEM,Yemen,2024,submitted_pending,7,Services and applications,29,21c,Digital identity management of individuals for health,2.0,2.4,3.0
+YEM,Yemen,2024,submitted_pending,7,Services and applications,34,22,Secure Patient Feedback Systems,1.0,2.4,3.0
+YEM,Yemen,2024,submitted_pending,7,Services and applications,35,23,Population health management contribution of digital health,5.0,2.4,3.0
+YEM,Yemen,2023,platform_prepopulated,1,Leadership and governance,1,1,Digital health prioritized at the national level through dedicated bodies / mechanisms for governance,,,
+YEM,Yemen,2023,platform_prepopulated,1,Leadership and governance,2,2,Digital Health prioritized at the national level through planning,,,
+YEM,Yemen,2023,platform_prepopulated,1,Leadership and governance,30,2a,Health is prioritized in national digital transformation and data governance policies,,,
+YEM,Yemen,2023,platform_prepopulated,1,Leadership and governance,31,3,Readiness for emerging technologies adoption and governance,,,
+YEM,Yemen,2023,platform_prepopulated,1,Leadership and governance,32,4,"Diversity, Equity, and human rights analysis, planning and monitoring included in national digital health strategies and plans",,,
+YEM,Yemen,2023,platform_prepopulated,1,Leadership and governance,33,4a,Gender considerations accounted for in digital health strategies and digital health governance,,,
+YEM,Yemen,2023,platform_prepopulated,2,Strategy and investment,3,5,National eHealth/ Digital Health Strategy or Framework,,,
+YEM,Yemen,2023,platform_prepopulated,2,Strategy and investment,37,5a,National digital strategy alignment with Universal Health Coverage (UHC) Core Components,,,
+YEM,Yemen,2023,platform_prepopulated,2,Strategy and investment,4,6,Public funding for digital health,,,
+YEM,Yemen,2023,platform_prepopulated,2,Strategy and investment,38,6a,Private sector participation and investments in digital health,,,
+YEM,Yemen,2023,platform_prepopulated,3,"Legislation, policy and compliance",5,7,Legal Framework for Data Protection (Security/ Cybersecurity),1.0,1.0,1.0
+YEM,Yemen,2023,platform_prepopulated,3,"Legislation, policy and compliance",6,8,"Laws or Regulations for privacy, consent, confidentiality and access to health information (Privacy)",,1.0,1.0
+YEM,Yemen,2023,platform_prepopulated,3,"Legislation, policy and compliance",7,9,Protocol for regulating or certifying devices and/or health services- including provisions for AI and algorithms (at higher stages of maturity),,1.0,1.0
+YEM,Yemen,2023,platform_prepopulated,3,"Legislation, policy and compliance",36,9a,Protocol for regulating and certifying AI within health services,,1.0,1.0
+YEM,Yemen,2023,platform_prepopulated,3,"Legislation, policy and compliance",8,10,Cross-border data security and sharing,,1.0,1.0
+YEM,Yemen,2023,platform_prepopulated,4,Workforce,9,11,Digital health integrated in health and related professional pre-service training (prior to deployment),,,
+YEM,Yemen,2023,platform_prepopulated,4,Workforce,10,12,Digital health integrated in health and related professional in-service training (after to deployment),,,
+YEM,Yemen,2023,platform_prepopulated,4,Workforce,11,13,Training of digital health workforce,,,
+YEM,Yemen,2023,platform_prepopulated,4,Workforce,12,14,Maturity of public sector digital health professional careers,,,
+YEM,Yemen,2023,platform_prepopulated,5,Standards and interoperability,13,15,National digital health architecture and/or health information exchange,,,
+YEM,Yemen,2023,platform_prepopulated,5,Standards and interoperability,14,16,Health information standards,,,
+YEM,Yemen,2023,platform_prepopulated,6,Infrastructure,15,17,Network readiness,,2.0,2.0
+YEM,Yemen,2023,platform_prepopulated,6,Infrastructure,16,18,Planning and support for ongoing digital health infrastructure maintenance,2.0,2.0,2.0
+YEM,Yemen,2023,platform_prepopulated,7,Services and applications,17,19,Nationally scaled digital health systems,,,
+YEM,Yemen,2023,platform_prepopulated,7,Services and applications,18,20,"Digital identity management of service providers, administrators, and facilities for digital health, including location data for GIS mapping",,,
+YEM,Yemen,2023,platform_prepopulated,7,Services and applications,19,21,Digital identity management of individuals for health,,,
+YEM,Yemen,2023,platform_prepopulated,7,Services and applications,27,21a,Digital identity management of individuals for health,,,
+YEM,Yemen,2023,platform_prepopulated,7,Services and applications,28,21b,Digital identity management of individuals for health,,,
+YEM,Yemen,2023,platform_prepopulated,7,Services and applications,29,21c,Digital identity management of individuals for health,,,
+YEM,Yemen,2023,platform_prepopulated,7,Services and applications,34,22,Secure Patient Feedback Systems,,,
+YEM,Yemen,2023,platform_prepopulated,7,Services and applications,35,23,Population health management contribution of digital health,,,

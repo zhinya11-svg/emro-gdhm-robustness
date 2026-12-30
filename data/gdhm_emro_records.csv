@@ -1,0 +1,28 @@
+iso3,country,year,status,n_indicators,n_scored,updated,overall_phase_published,overall_phase_ceiling_rule
+AFG,Afghanistan,2024,submitted_pending,31,20,May 2024,2,2.0
+AFG,Afghanistan,2023,submitted_pending,31,21,May 2023,2,2.0
+AFG,Afghanistan,Version1,approved,31,20,November 2018,2,2.0
+BHR,Bahrain,2023,platform_prepopulated,31,7,May 2023,4,
+EGY,Egypt,2023,approved,31,31,July 2023,3,3.0
+IRN,"Iran, Islamic Republic of",2023,platform_prepopulated,31,7,May 2023,4,
+IRQ,Iraq,2023,approved,31,30,May 2023,2,2.0
+JOR,Jordan,2023,submitted_pending,31,30,May 2023,3,3.0
+JOR,Jordan,Version1,approved,31,22,May 2018,4,4.0
+KWT,Kuwait,2023,platform_prepopulated,31,7,May 2023,4,
+KWT,Kuwait,Version1,approved,31,22,March 2019,3,3.0
+LBN,Lebanon,2023,platform_prepopulated,31,7,May 2023,3,
+LBY,Libya,2023,platform_prepopulated,31,2,May 2023,3,
+MAR,Morocco,2024,approved,31,31,October 2024,2,2.0
+MAR,Morocco,2023,approved,31,31,May 2023,2,2.0
+OMN,Oman,2023,platform_prepopulated,31,7,May 2023,4,
+PAK,Pakistan,2023,approved,31,30,May 2023,2,2.0
+PAK,Pakistan,Version1,approved,31,22,December 2018,2,2.0
+QAT,Qatar,2023,platform_prepopulated,31,7,May 2023,4,
+SAU,Saudi Arabia,2024,approved,31,31,September 2024,5,5.0
+SAU,Saudi Arabia,2023,approved,31,31,August 2023,5,5.0
+SOM,Somalia,2024,approved,31,29,September 2024,2,2.0
+SDN,Sudan,2023,platform_prepopulated,31,2,May 2023,3,
+TUN,Tunisia,2023,platform_prepopulated,31,7,May 2023,4,
+ARE,United Arab Emirates,2023,approved,31,31,May 2023,5,5.0
+YEM,Yemen,2024,submitted_pending,31,30,December 2024,2,2.0
+YEM,Yemen,2023,platform_prepopulated,31,2,May 2023,2,
